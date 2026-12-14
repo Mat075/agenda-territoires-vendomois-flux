@@ -37,6 +37,8 @@ Les informations restent sous la responsabilité de l'organisme qui les publie. 
 
 **Agenda de destination.** `agenda_cible_uid` et `agenda_cible_slug` indiquent l'agenda du réseau où intégrer l'événement. Les événements de l'Office de Tourisme vont dans **Vendôme Tourisme** (`vendome-tourisme`, uid 3531706), qui remonte lui-même dans Territoires Vendômois. Les événements de la CATV et de la Ville n'ont pas de destination : ils sont saisis directement dans OpenAgenda et ne sont pas à importer depuis ce flux.
 
+**Horaires.** `creneaux` liste les séances à venir sous la forme `début/fin | début/fin`, en ISO 8601 à l'heure de Paris (par exemple `2027-02-18T20:30:00+01:00/2027-02-18T22:30:00+01:00`), au plus 60 séances sur 400 jours. Chaque séance correspond à une occurrence OpenAgenda. Quand la fiche ne donne que l'heure de début, la fin est fixée deux heures plus tard (au plus tard 23:59) et `horaires_fin_estimee` vaut `oui`. `creneaux` est vide quand la fiche n'indique aucune heure, ou quand une note restreint les horaires (« sauf… », « semaines impaires », « vacances scolaires », « peuvent varier selon la météo »…) : le texte de la fiche est alors dans `horaires`, et les séances sont à saisir à la main.
+
 **Lieux existants.** À chaque passage, le flux lit le jeu de lieux partagé du réseau. Il ne crée aucun lieu et, en cas de doute, n'en choisit aucun :
 
 - `lieu_uid` : lieu OpenAgenda existant à utiliser ;
