@@ -35,8 +35,15 @@ Les informations restent sous la responsabilité de l'organisme qui les publie. 
 
 ## Pour l'intégration
 
+**Agenda de destination.** `agenda_cible_uid` et `agenda_cible_slug` indiquent l'agenda du réseau où intégrer l'événement. Les événements de l'Office de Tourisme vont dans **Vendôme Tourisme** (`vendome-tourisme`, uid 3531706), qui remonte lui-même dans Territoires Vendômois. Les événements de la CATV et de la Ville n'ont pas de destination : ils sont saisis directement dans OpenAgenda et ne sont pas à importer depuis ce flux.
+
+**Lieux existants.** À chaque passage, le flux lit le jeu de lieux partagé du réseau. Il ne crée aucun lieu et, en cas de doute, n'en choisit aucun :
+
+- `lieu_uid` : lieu OpenAgenda existant à utiliser ;
+- `lieu_correspondance` : `nom` (même nom, même code postal et même commune), `nom_proche` (un nom contient l'autre avec un mot distinctif, à moins de 150 m), `plusieurs` (lieux possibles listés dans `lieu_candidats`, en général des doublons restants du jeu de lieux), `aucun` (pas de lieu reconnu : décider à partir de `lieu_nom` et `adresse`).
+
 - `id` est stable d'un passage à l'autre (par exemple `ot-vendome-2627554` ou `catv-arturo-brachetti`). Il permet de créer un événement puis de le mettre à jour sans le dupliquer.
-- `empreinte` change quand le contenu de l'événement change. Un événement dont l'empreinte n'a pas bougé n'a pas besoin d'être réimporté.
+- `empreinte` change quand le contenu de l'événement, son agenda de destination ou son `lieu_uid` change. Un événement dont l'empreinte n'a pas bougé n'a pas besoin d'être réimporté.
 - `doublons_possibles` liste les `id` d'autres sources qui annoncent probablement le même événement (même date de début, titre proche). Rien n'est supprimé : la fusion se décide à l'intégration.
 - Seuls les événements à venir figurent dans le flux. Un événement qui disparaît du flux est passé ou a été retiré du site d'origine.
 - Si une source tombe en panne ou renvoie un volume anormalement bas, son fichier précédent est conservé et `index.json` le signale dans `alertes`.
