@@ -1,10 +1,11 @@
 {
   "titre": "Événements collectés sur les sites publics du Territoire Vendômois",
   "description": "Flux destiné à l'intégration dans le réseau d'agendas OpenAgenda du Territoire Vendômois. Chaque événement indique sa source, la page d'origine et la date de collecte. Les informations restent sous la responsabilité de l'organisme qui les publie ; en cas d'erreur, la correction se fait à la source.",
-  "version_schema": "1.1",
-  "genere_le": "2026-12-14T16:23:14+00:00",
+  "version_schema": "1.2",
+  "genere_le": "2026-12-14T17:51:39+00:00",
   "identifiant": "Le champ id est stable d'un passage à l'autre (dérivé de url_fiche) ; empreinte change quand le contenu de l'événement, son agenda cible ou son lieu_uid change.",
   "doublons": "Dans tous.json, doublons_possibles liste les id d'autres sources ayant la même date de début et un titre proche. Rien n'est supprimé.",
+  "horaires": "creneaux liste les séances à venir au format « début/fin | début/fin » (ISO 8601, heure de Paris avec son décalage). Quand la fiche ne donne qu'une heure de début, la fin est estimée à deux heures plus tard (plafonnée à 23:59) et horaires_fin_estimee vaut oui. creneaux est vide quand la fiche n'indique aucune heure, ou quand une note restreint les horaires (« sauf… », « semaines impaires », « vacances scolaires »…) : horaires reprend alors le texte de la fiche, à saisir à la main. Au plus 60 séances par événement, sur 400 jours.",
   "agenda_cible": "agenda_cible_uid et agenda_cible_slug désignent l'agenda du réseau où intégrer l'événement ; vides tant que la destination n'est pas arrêtée.",
   "lieux": {
     "explication": "lieu_uid désigne le lieu OpenAgenda existant à utiliser, quand la correspondance est sûre. Aucun lieu n'est créé par le flux. lieu_correspondance : nom (même nom, même code postal et même commune ; pour un nom générique comme « Médiathèque », moins de 150 m en plus), nom_proche (un nom contient l'autre avec un mot distinctif, même code postal, moins de 150 m), plusieurs (lieux possibles listés dans lieu_candidats, à trancher), aucun (pas de lieu existant reconnu : voir lieu_nom et adresse).",
@@ -72,6 +73,8 @@
     "date_debut",
     "date_fin",
     "horaires",
+    "creneaux",
+    "horaires_fin_estimee",
     "lieu_nom",
     "adresse",
     "code_postal",
