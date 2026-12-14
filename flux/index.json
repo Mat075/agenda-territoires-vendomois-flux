@@ -1,10 +1,16 @@
 {
   "titre": "Événements collectés sur les sites publics du Territoire Vendômois",
   "description": "Flux destiné à l'intégration dans le réseau d'agendas OpenAgenda du Territoire Vendômois. Chaque événement indique sa source, la page d'origine et la date de collecte. Les informations restent sous la responsabilité de l'organisme qui les publie ; en cas d'erreur, la correction se fait à la source.",
-  "version_schema": "1.0",
-  "genere_le": "2026-12-14T14:28:06+00:00",
-  "identifiant": "Le champ id est stable d'un passage à l'autre (dérivé de url_fiche) ; empreinte change quand le contenu de l'événement change.",
+  "version_schema": "1.1",
+  "genere_le": "2026-12-14T16:23:14+00:00",
+  "identifiant": "Le champ id est stable d'un passage à l'autre (dérivé de url_fiche) ; empreinte change quand le contenu de l'événement, son agenda cible ou son lieu_uid change.",
   "doublons": "Dans tous.json, doublons_possibles liste les id d'autres sources ayant la même date de début et un titre proche. Rien n'est supprimé.",
+  "agenda_cible": "agenda_cible_uid et agenda_cible_slug désignent l'agenda du réseau où intégrer l'événement ; vides tant que la destination n'est pas arrêtée.",
+  "lieux": {
+    "explication": "lieu_uid désigne le lieu OpenAgenda existant à utiliser, quand la correspondance est sûre. Aucun lieu n'est créé par le flux. lieu_correspondance : nom (même nom, même code postal et même commune ; pour un nom générique comme « Médiathèque », moins de 150 m en plus), nom_proche (un nom contient l'autre avec un mot distinctif, même code postal, moins de 150 m), plusieurs (lieux possibles listés dans lieu_candidats, à trancher), aucun (pas de lieu existant reconnu : voir lieu_nom et adresse).",
+    "referentiel_agenda_uid": 3531706,
+    "referentiel_lu": true
+  },
   "evenements": 155,
   "sources": [
     {
@@ -13,6 +19,11 @@
       "site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
       "methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
       "frequence": "quotidienne",
+      "agenda_cible": {
+        "uid": "3531706",
+        "slug": "vendome-tourisme",
+        "titre": "Vendôme Tourisme"
+      },
       "evenements": 134,
       "derniere_collecte": "2026-12-14",
       "fichiers": {
@@ -26,6 +37,7 @@
       "site": "https://www.territoiresvendomois.fr/evenements/",
       "methode": "Flux RSS officiel du site (/evenements/feed/), complété par la fiche publique de chaque événement",
       "frequence": "hebdomadaire",
+      "agenda_cible": null,
       "evenements": 10,
       "derniere_collecte": "2026-12-14",
       "fichiers": {
@@ -39,6 +51,7 @@
       "site": "https://www.vendome.eu/evenements/",
       "methode": "Flux RSS officiel du site (/evenements/feed/), complété par la fiche publique de chaque événement",
       "frequence": "hebdomadaire",
+      "agenda_cible": null,
       "evenements": 11,
       "derniere_collecte": "2026-12-14",
       "fichiers": {
@@ -73,6 +86,11 @@
     "email",
     "site_web",
     "organisateur",
+    "agenda_cible_uid",
+    "agenda_cible_slug",
+    "lieu_uid",
+    "lieu_correspondance",
+    "lieu_candidats",
     "source_id",
     "source_nom",
     "source_site",
