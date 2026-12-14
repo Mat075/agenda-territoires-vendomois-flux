@@ -1,0 +1,85 @@
+{
+  "titre": "Événements collectés sur les sites publics du Territoire Vendômois",
+  "description": "Flux destiné à l'intégration dans le réseau d'agendas OpenAgenda du Territoire Vendômois. Chaque événement indique sa source, la page d'origine et la date de collecte. Les informations restent sous la responsabilité de l'organisme qui les publie ; en cas d'erreur, la correction se fait à la source.",
+  "version_schema": "1.0",
+  "genere_le": "2026-12-14T14:28:06+00:00",
+  "identifiant": "Le champ id est stable d'un passage à l'autre (dérivé de url_fiche) ; empreinte change quand le contenu de l'événement change.",
+  "doublons": "Dans tous.json, doublons_possibles liste les id d'autres sources ayant la même date de début et un titre proche. Rien n'est supprimé.",
+  "evenements": 155,
+  "sources": [
+    {
+      "id": "ot-vendome",
+      "nom": "Office de Tourisme du Vendômois",
+      "site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+      "methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+      "frequence": "quotidienne",
+      "evenements": 134,
+      "derniere_collecte": "2026-12-14",
+      "fichiers": {
+        "json": "ot-vendome.json",
+        "csv": "ot-vendome.csv"
+      }
+    },
+    {
+      "id": "catv",
+      "nom": "Communauté d'agglomération Territoires Vendômois",
+      "site": "https://www.territoiresvendomois.fr/evenements/",
+      "methode": "Flux RSS officiel du site (/evenements/feed/), complété par la fiche publique de chaque événement",
+      "frequence": "hebdomadaire",
+      "evenements": 10,
+      "derniere_collecte": "2026-12-14",
+      "fichiers": {
+        "json": "catv.json",
+        "csv": "catv.csv"
+      }
+    },
+    {
+      "id": "ville-vendome",
+      "nom": "Ville de Vendôme",
+      "site": "https://www.vendome.eu/evenements/",
+      "methode": "Flux RSS officiel du site (/evenements/feed/), complété par la fiche publique de chaque événement",
+      "frequence": "hebdomadaire",
+      "evenements": 11,
+      "derniere_collecte": "2026-12-14",
+      "fichiers": {
+        "json": "ville-vendome.json",
+        "csv": "ville-vendome.csv"
+      }
+    }
+  ],
+  "alertes": [],
+  "fichiers": {
+    "json": "tous.json",
+    "csv": "tous.csv"
+  },
+  "champs": [
+    "id",
+    "titre",
+    "description",
+    "date_debut",
+    "date_fin",
+    "horaires",
+    "lieu_nom",
+    "adresse",
+    "code_postal",
+    "commune",
+    "latitude",
+    "longitude",
+    "categorie",
+    "tarifs",
+    "gratuit",
+    "image_url",
+    "telephone",
+    "email",
+    "site_web",
+    "organisateur",
+    "source_id",
+    "source_nom",
+    "source_site",
+    "source_methode",
+    "url_fiche",
+    "date_collecte",
+    "empreinte",
+    "doublons_possibles"
+  ]
+}
