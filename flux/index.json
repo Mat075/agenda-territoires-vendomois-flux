@@ -2,7 +2,7 @@
   "titre": "Événements collectés sur les sites publics du Territoire Vendômois",
   "description": "Flux destiné à l'intégration dans le réseau d'agendas OpenAgenda du Territoire Vendômois. Chaque événement indique sa source, la page d'origine et la date de collecte. Les informations restent sous la responsabilité de l'organisme qui les publie ; en cas d'erreur, la correction se fait à la source.",
   "version_schema": "1.2",
-  "genere_le": "2026-12-14T17:51:39+00:00",
+  "genere_le": "2026-12-16T00:55:31+00:00",
   "identifiant": "Le champ id est stable d'un passage à l'autre (dérivé de url_fiche) ; empreinte change quand le contenu de l'événement, son agenda cible ou son lieu_uid change.",
   "doublons": "Dans tous.json, doublons_possibles liste les id d'autres sources ayant la même date de début et un titre proche. Rien n'est supprimé.",
   "horaires": "creneaux liste les séances à venir au format « début/fin | début/fin » (ISO 8601, heure de Paris avec son décalage). Quand la fiche ne donne qu'une heure de début, la fin est estimée à deux heures plus tard (plafonnée à 23:59) et horaires_fin_estimee vaut oui. creneaux est vide quand la fiche n'indique aucune heure, ou quand une note restreint les horaires (« sauf… », « semaines impaires », « vacances scolaires »…) : horaires reprend alors le texte de la fiche, à saisir à la main. Au plus 60 séances par événement, sur 400 jours.",
@@ -12,7 +12,7 @@
     "referentiel_agenda_uid": 3531706,
     "referentiel_lu": true
   },
-  "evenements": 155,
+  "evenements": 150,
   "sources": [
     {
       "id": "ot-vendome",
@@ -25,8 +25,8 @@
         "slug": "vendome-tourisme",
         "titre": "Vendôme Tourisme"
       },
-      "evenements": 134,
-      "derniere_collecte": "2026-12-14",
+      "evenements": 129,
+      "derniere_collecte": "2026-12-16",
       "fichiers": {
         "json": "ot-vendome.json",
         "csv": "ot-vendome.csv"
