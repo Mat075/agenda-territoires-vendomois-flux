@@ -33,7 +33,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-place-saint-martin-a-vendome-vendome-fr-2627554/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -70,44 +70,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-des-rottes-a-vendome-vendome-fr-2530873/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
-    "id": "ot-vendome-3380909",
-    "titre": "Le Petit marché à Saint-Firmin-des-Près",
-    "description": "Marché tous les mardis ; semaines impaires. Le Petit marché à Saint-Firmin-des-Près. Avec vos commerçants habituels : boucher-charcutier : Pascal Gauthier (Morée), Bioperma Joaquin : producteur maraicher et fleurs (Beauchêne), pain au levain, four à bois farine bio, Clara et Laure du Fournil du Feu de Joie, fournitures et créations (mercerie) : Sandrine Descamps.",
-    "date_debut": "2026-01-02",
-    "date_fin": "2026-12-31",
-    "horaires": "Du 2 janvier 2026 au 31 décembre 2026 Lundi Fermé Mardi 14:00 - 17:00 Mercredi Fermé Jeudi Fermé Vendredi Fermé Samedi Fermé Dimanche Fermé * Marché tous les mardis ; semaines impaires.",
-    "creneaux": "",
-    "horaires_fin_estimee": "",
-    "lieu_nom": "",
-    "adresse": "Place de l'église",
-    "code_postal": "41100",
-    "commune": "Saint-Firmin-des-Prés",
-    "latitude": "47.8417423",
-    "longitude": "1.11230830",
-    "categorie": "Marché",
-    "tarifs": "Gratuit",
-    "gratuit": "oui",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Haricots--olenchic-Pixabay.png",
-    "telephone": "02 54 73 06 46",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "",
-    "lieu_correspondance": "aucun",
-    "lieu_candidats": "",
-    "empreinte": "7ddf00ad4535e6e6",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/le-petit-marche-a-saint-firmin-des-pres-saint-firmin-des-pres-fr-3380909/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -117,7 +80,7 @@
     "date_debut": "2026-01-02",
     "date_fin": "2027-12-31",
     "horaires": "Du 2 janvier 2026 au 31 décembre 2026 Du 2 janvier 2027 au 31 décembre 2027 Lundi Fermé Mardi Fermé Mercredi 16:00 - 19:00 Jeudi Fermé Vendredi Fermé Samedi Fermé Dimanche Fermé Lundi Fermé Mardi Fermé Mercredi 16:00 - 19:00 Jeudi Fermé Vendredi Fermé Samedi Fermé Dimanche Fermé",
-    "creneaux": "2026-12-16T16:00:00+01:00/2026-12-16T19:00:00+01:00 | 2026-12-23T16:00:00+01:00/2026-12-23T19:00:00+01:00 | 2026-12-30T16:00:00+01:00/2026-12-30T19:00:00+01:00 | 2027-01-06T16:00:00+01:00/2027-01-06T19:00:00+01:00 | 2027-01-13T16:00:00+01:00/2027-01-13T19:00:00+01:00 | 2027-01-20T16:00:00+01:00/2027-01-20T19:00:00+01:00 | 2027-01-27T16:00:00+01:00/2027-01-27T19:00:00+01:00 | 2027-02-03T16:00:00+01:00/2027-02-03T19:00:00+01:00 | 2027-02-10T16:00:00+01:00/2027-02-10T19:00:00+01:00 | 2027-02-17T16:00:00+01:00/2027-02-17T19:00:00+01:00 | 2027-02-24T16:00:00+01:00/2027-02-24T19:00:00+01:00 | 2027-03-03T16:00:00+01:00/2027-03-03T19:00:00+01:00 | 2027-03-10T16:00:00+01:00/2027-03-10T19:00:00+01:00 | 2027-03-17T16:00:00+01:00/2027-03-17T19:00:00+01:00 | 2027-03-24T16:00:00+01:00/2027-03-24T19:00:00+01:00 | 2027-03-31T16:00:00+02:00/2027-03-31T19:00:00+02:00 | 2027-04-07T16:00:00+02:00/2027-04-07T19:00:00+02:00 | 2027-04-14T16:00:00+02:00/2027-04-14T19:00:00+02:00 | 2027-04-21T16:00:00+02:00/2027-04-21T19:00:00+02:00 | 2027-04-28T16:00:00+02:00/2027-04-28T19:00:00+02:00 | 2027-05-05T16:00:00+02:00/2027-05-05T19:00:00+02:00 | 2027-05-12T16:00:00+02:00/2027-05-12T19:00:00+02:00 | 2027-05-19T16:00:00+02:00/2027-05-19T19:00:00+02:00 | 2027-05-26T16:00:00+02:00/2027-05-26T19:00:00+02:00 | 2027-06-02T16:00:00+02:00/2027-06-02T19:00:00+02:00 | 2027-06-09T16:00:00+02:00/2027-06-09T19:00:00+02:00 | 2027-06-16T16:00:00+02:00/2027-06-16T19:00:00+02:00 | 2027-06-23T16:00:00+02:00/2027-06-23T19:00:00+02:00 | 2027-06-30T16:00:00+02:00/2027-06-30T19:00:00+02:00 | 2027-07-07T16:00:00+02:00/2027-07-07T19:00:00+02:00 | 2027-07-14T16:00:00+02:00/2027-07-14T19:00:00+02:00 | 2027-07-21T16:00:00+02:00/2027-07-21T19:00:00+02:00 | 2027-07-28T16:00:00+02:00/2027-07-28T19:00:00+02:00 | 2027-08-04T16:00:00+02:00/2027-08-04T19:00:00+02:00 | 2027-08-11T16:00:00+02:00/2027-08-11T19:00:00+02:00 | 2027-08-18T16:00:00+02:00/2027-08-18T19:00:00+02:00 | 2027-08-25T16:00:00+02:00/2027-08-25T19:00:00+02:00 | 2027-09-01T16:00:00+02:00/2027-09-01T19:00:00+02:00 | 2027-09-08T16:00:00+02:00/2027-09-08T19:00:00+02:00 | 2027-09-15T16:00:00+02:00/2027-09-15T19:00:00+02:00 | 2027-09-22T16:00:00+02:00/2027-09-22T19:00:00+02:00 | 2027-09-29T16:00:00+02:00/2027-09-29T19:00:00+02:00 | 2027-10-06T16:00:00+02:00/2027-10-06T19:00:00+02:00 | 2027-10-13T16:00:00+02:00/2027-10-13T19:00:00+02:00 | 2027-10-20T16:00:00+02:00/2027-10-20T19:00:00+02:00 | 2027-10-27T16:00:00+02:00/2027-10-27T19:00:00+02:00 | 2027-11-03T16:00:00+01:00/2027-11-03T19:00:00+01:00 | 2027-11-10T16:00:00+01:00/2027-11-10T19:00:00+01:00 | 2027-11-17T16:00:00+01:00/2027-11-17T19:00:00+01:00 | 2027-11-24T16:00:00+01:00/2027-11-24T19:00:00+01:00 | 2027-12-01T16:00:00+01:00/2027-12-01T19:00:00+01:00 | 2027-12-08T16:00:00+01:00/2027-12-08T19:00:00+01:00 | 2027-12-15T16:00:00+01:00/2027-12-15T19:00:00+01:00 | 2027-12-22T16:00:00+01:00/2027-12-22T19:00:00+01:00 | 2027-12-29T16:00:00+01:00/2027-12-29T19:00:00+01:00",
+    "creneaux": "2026-12-23T16:00:00+01:00/2026-12-23T19:00:00+01:00 | 2026-12-30T16:00:00+01:00/2026-12-30T19:00:00+01:00 | 2027-01-06T16:00:00+01:00/2027-01-06T19:00:00+01:00 | 2027-01-13T16:00:00+01:00/2027-01-13T19:00:00+01:00 | 2027-01-20T16:00:00+01:00/2027-01-20T19:00:00+01:00 | 2027-01-27T16:00:00+01:00/2027-01-27T19:00:00+01:00 | 2027-02-03T16:00:00+01:00/2027-02-03T19:00:00+01:00 | 2027-02-10T16:00:00+01:00/2027-02-10T19:00:00+01:00 | 2027-02-17T16:00:00+01:00/2027-02-17T19:00:00+01:00 | 2027-02-24T16:00:00+01:00/2027-02-24T19:00:00+01:00 | 2027-03-03T16:00:00+01:00/2027-03-03T19:00:00+01:00 | 2027-03-10T16:00:00+01:00/2027-03-10T19:00:00+01:00 | 2027-03-17T16:00:00+01:00/2027-03-17T19:00:00+01:00 | 2027-03-24T16:00:00+01:00/2027-03-24T19:00:00+01:00 | 2027-03-31T16:00:00+02:00/2027-03-31T19:00:00+02:00 | 2027-04-07T16:00:00+02:00/2027-04-07T19:00:00+02:00 | 2027-04-14T16:00:00+02:00/2027-04-14T19:00:00+02:00 | 2027-04-21T16:00:00+02:00/2027-04-21T19:00:00+02:00 | 2027-04-28T16:00:00+02:00/2027-04-28T19:00:00+02:00 | 2027-05-05T16:00:00+02:00/2027-05-05T19:00:00+02:00 | 2027-05-12T16:00:00+02:00/2027-05-12T19:00:00+02:00 | 2027-05-19T16:00:00+02:00/2027-05-19T19:00:00+02:00 | 2027-05-26T16:00:00+02:00/2027-05-26T19:00:00+02:00 | 2027-06-02T16:00:00+02:00/2027-06-02T19:00:00+02:00 | 2027-06-09T16:00:00+02:00/2027-06-09T19:00:00+02:00 | 2027-06-16T16:00:00+02:00/2027-06-16T19:00:00+02:00 | 2027-06-23T16:00:00+02:00/2027-06-23T19:00:00+02:00 | 2027-06-30T16:00:00+02:00/2027-06-30T19:00:00+02:00 | 2027-07-07T16:00:00+02:00/2027-07-07T19:00:00+02:00 | 2027-07-14T16:00:00+02:00/2027-07-14T19:00:00+02:00 | 2027-07-21T16:00:00+02:00/2027-07-21T19:00:00+02:00 | 2027-07-28T16:00:00+02:00/2027-07-28T19:00:00+02:00 | 2027-08-04T16:00:00+02:00/2027-08-04T19:00:00+02:00 | 2027-08-11T16:00:00+02:00/2027-08-11T19:00:00+02:00 | 2027-08-18T16:00:00+02:00/2027-08-18T19:00:00+02:00 | 2027-08-25T16:00:00+02:00/2027-08-25T19:00:00+02:00 | 2027-09-01T16:00:00+02:00/2027-09-01T19:00:00+02:00 | 2027-09-08T16:00:00+02:00/2027-09-08T19:00:00+02:00 | 2027-09-15T16:00:00+02:00/2027-09-15T19:00:00+02:00 | 2027-09-22T16:00:00+02:00/2027-09-22T19:00:00+02:00 | 2027-09-29T16:00:00+02:00/2027-09-29T19:00:00+02:00 | 2027-10-06T16:00:00+02:00/2027-10-06T19:00:00+02:00 | 2027-10-13T16:00:00+02:00/2027-10-13T19:00:00+02:00 | 2027-10-20T16:00:00+02:00/2027-10-20T19:00:00+02:00 | 2027-10-27T16:00:00+02:00/2027-10-27T19:00:00+02:00 | 2027-11-03T16:00:00+01:00/2027-11-03T19:00:00+01:00 | 2027-11-10T16:00:00+01:00/2027-11-10T19:00:00+01:00 | 2027-11-17T16:00:00+01:00/2027-11-17T19:00:00+01:00 | 2027-11-24T16:00:00+01:00/2027-11-24T19:00:00+01:00 | 2027-12-01T16:00:00+01:00/2027-12-01T19:00:00+01:00 | 2027-12-08T16:00:00+01:00/2027-12-08T19:00:00+01:00 | 2027-12-15T16:00:00+01:00/2027-12-15T19:00:00+01:00 | 2027-12-22T16:00:00+01:00/2027-12-22T19:00:00+01:00 | 2027-12-29T16:00:00+01:00/2027-12-29T19:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Parc Ronsard",
     "adresse": "",
@@ -138,13 +101,13 @@
     "lieu_uid": "16365137",
     "lieu_correspondance": "nom",
     "lieu_candidats": "",
-    "empreinte": "c671f7aef4339754",
+    "empreinte": "328b3084a04844fa",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-bio-de-vendome-vendome-fr-2530798/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -154,7 +117,7 @@
     "date_debut": "2026-01-02",
     "date_fin": "2027-12-31",
     "horaires": "Du 2 janvier 2026 au 31 décembre 2026 Toute l'année 2027 Lundi Fermé Mardi Fermé Mercredi 08:00 - 13:00 Jeudi Fermé Vendredi Fermé Samedi 08:00 - 13:00 Dimanche Fermé Lundi Fermé Mardi Fermé Mercredi 08:00 - 13:00 Jeudi Fermé Vendredi Fermé Samedi 08:00 - 13:00 Dimanche Fermé",
-    "creneaux": "2026-12-16T08:00:00+01:00/2026-12-16T13:00:00+01:00 | 2026-12-19T08:00:00+01:00/2026-12-19T13:00:00+01:00 | 2026-12-23T08:00:00+01:00/2026-12-23T13:00:00+01:00 | 2026-12-26T08:00:00+01:00/2026-12-26T13:00:00+01:00 | 2026-12-30T08:00:00+01:00/2026-12-30T13:00:00+01:00 | 2027-01-02T08:00:00+01:00/2027-01-02T13:00:00+01:00 | 2027-01-06T08:00:00+01:00/2027-01-06T13:00:00+01:00 | 2027-01-09T08:00:00+01:00/2027-01-09T13:00:00+01:00 | 2027-01-13T08:00:00+01:00/2027-01-13T13:00:00+01:00 | 2027-01-16T08:00:00+01:00/2027-01-16T13:00:00+01:00 | 2027-01-20T08:00:00+01:00/2027-01-20T13:00:00+01:00 | 2027-01-23T08:00:00+01:00/2027-01-23T13:00:00+01:00 | 2027-01-27T08:00:00+01:00/2027-01-27T13:00:00+01:00 | 2027-01-30T08:00:00+01:00/2027-01-30T13:00:00+01:00 | 2027-02-03T08:00:00+01:00/2027-02-03T13:00:00+01:00 | 2027-02-06T08:00:00+01:00/2027-02-06T13:00:00+01:00 | 2027-02-10T08:00:00+01:00/2027-02-10T13:00:00+01:00 | 2027-02-13T08:00:00+01:00/2027-02-13T13:00:00+01:00 | 2027-02-17T08:00:00+01:00/2027-02-17T13:00:00+01:00 | 2027-02-20T08:00:00+01:00/2027-02-20T13:00:00+01:00 | 2027-02-24T08:00:00+01:00/2027-02-24T13:00:00+01:00 | 2027-02-27T08:00:00+01:00/2027-02-27T13:00:00+01:00 | 2027-03-03T08:00:00+01:00/2027-03-03T13:00:00+01:00 | 2027-03-06T08:00:00+01:00/2027-03-06T13:00:00+01:00 | 2027-03-10T08:00:00+01:00/2027-03-10T13:00:00+01:00 | 2027-03-13T08:00:00+01:00/2027-03-13T13:00:00+01:00 | 2027-03-17T08:00:00+01:00/2027-03-17T13:00:00+01:00 | 2027-03-20T08:00:00+01:00/2027-03-20T13:00:00+01:00 | 2027-03-24T08:00:00+01:00/2027-03-24T13:00:00+01:00 | 2027-03-27T08:00:00+01:00/2027-03-27T13:00:00+01:00 | 2027-03-31T08:00:00+02:00/2027-03-31T13:00:00+02:00 | 2027-04-03T08:00:00+02:00/2027-04-03T13:00:00+02:00 | 2027-04-07T08:00:00+02:00/2027-04-07T13:00:00+02:00 | 2027-04-10T08:00:00+02:00/2027-04-10T13:00:00+02:00 | 2027-04-14T08:00:00+02:00/2027-04-14T13:00:00+02:00 | 2027-04-17T08:00:00+02:00/2027-04-17T13:00:00+02:00 | 2027-04-21T08:00:00+02:00/2027-04-21T13:00:00+02:00 | 2027-04-24T08:00:00+02:00/2027-04-24T13:00:00+02:00 | 2027-04-28T08:00:00+02:00/2027-04-28T13:00:00+02:00 | 2027-05-01T08:00:00+02:00/2027-05-01T13:00:00+02:00 | 2027-05-05T08:00:00+02:00/2027-05-05T13:00:00+02:00 | 2027-05-08T08:00:00+02:00/2027-05-08T13:00:00+02:00 | 2027-05-12T08:00:00+02:00/2027-05-12T13:00:00+02:00 | 2027-05-15T08:00:00+02:00/2027-05-15T13:00:00+02:00 | 2027-05-19T08:00:00+02:00/2027-05-19T13:00:00+02:00 | 2027-05-22T08:00:00+02:00/2027-05-22T13:00:00+02:00 | 2027-05-26T08:00:00+02:00/2027-05-26T13:00:00+02:00 | 2027-05-29T08:00:00+02:00/2027-05-29T13:00:00+02:00 | 2027-06-02T08:00:00+02:00/2027-06-02T13:00:00+02:00 | 2027-06-05T08:00:00+02:00/2027-06-05T13:00:00+02:00 | 2027-06-09T08:00:00+02:00/2027-06-09T13:00:00+02:00 | 2027-06-12T08:00:00+02:00/2027-06-12T13:00:00+02:00 | 2027-06-16T08:00:00+02:00/2027-06-16T13:00:00+02:00 | 2027-06-19T08:00:00+02:00/2027-06-19T13:00:00+02:00 | 2027-06-23T08:00:00+02:00/2027-06-23T13:00:00+02:00 | 2027-06-26T08:00:00+02:00/2027-06-26T13:00:00+02:00 | 2027-06-30T08:00:00+02:00/2027-06-30T13:00:00+02:00 | 2027-07-03T08:00:00+02:00/2027-07-03T13:00:00+02:00 | 2027-07-07T08:00:00+02:00/2027-07-07T13:00:00+02:00 | 2027-07-10T08:00:00+02:00/2027-07-10T13:00:00+02:00",
+    "creneaux": "2026-12-19T08:00:00+01:00/2026-12-19T13:00:00+01:00 | 2026-12-23T08:00:00+01:00/2026-12-23T13:00:00+01:00 | 2026-12-26T08:00:00+01:00/2026-12-26T13:00:00+01:00 | 2026-12-30T08:00:00+01:00/2026-12-30T13:00:00+01:00 | 2027-01-02T08:00:00+01:00/2027-01-02T13:00:00+01:00 | 2027-01-06T08:00:00+01:00/2027-01-06T13:00:00+01:00 | 2027-01-09T08:00:00+01:00/2027-01-09T13:00:00+01:00 | 2027-01-13T08:00:00+01:00/2027-01-13T13:00:00+01:00 | 2027-01-16T08:00:00+01:00/2027-01-16T13:00:00+01:00 | 2027-01-20T08:00:00+01:00/2027-01-20T13:00:00+01:00 | 2027-01-23T08:00:00+01:00/2027-01-23T13:00:00+01:00 | 2027-01-27T08:00:00+01:00/2027-01-27T13:00:00+01:00 | 2027-01-30T08:00:00+01:00/2027-01-30T13:00:00+01:00 | 2027-02-03T08:00:00+01:00/2027-02-03T13:00:00+01:00 | 2027-02-06T08:00:00+01:00/2027-02-06T13:00:00+01:00 | 2027-02-10T08:00:00+01:00/2027-02-10T13:00:00+01:00 | 2027-02-13T08:00:00+01:00/2027-02-13T13:00:00+01:00 | 2027-02-17T08:00:00+01:00/2027-02-17T13:00:00+01:00 | 2027-02-20T08:00:00+01:00/2027-02-20T13:00:00+01:00 | 2027-02-24T08:00:00+01:00/2027-02-24T13:00:00+01:00 | 2027-02-27T08:00:00+01:00/2027-02-27T13:00:00+01:00 | 2027-03-03T08:00:00+01:00/2027-03-03T13:00:00+01:00 | 2027-03-06T08:00:00+01:00/2027-03-06T13:00:00+01:00 | 2027-03-10T08:00:00+01:00/2027-03-10T13:00:00+01:00 | 2027-03-13T08:00:00+01:00/2027-03-13T13:00:00+01:00 | 2027-03-17T08:00:00+01:00/2027-03-17T13:00:00+01:00 | 2027-03-20T08:00:00+01:00/2027-03-20T13:00:00+01:00 | 2027-03-24T08:00:00+01:00/2027-03-24T13:00:00+01:00 | 2027-03-27T08:00:00+01:00/2027-03-27T13:00:00+01:00 | 2027-03-31T08:00:00+02:00/2027-03-31T13:00:00+02:00 | 2027-04-03T08:00:00+02:00/2027-04-03T13:00:00+02:00 | 2027-04-07T08:00:00+02:00/2027-04-07T13:00:00+02:00 | 2027-04-10T08:00:00+02:00/2027-04-10T13:00:00+02:00 | 2027-04-14T08:00:00+02:00/2027-04-14T13:00:00+02:00 | 2027-04-17T08:00:00+02:00/2027-04-17T13:00:00+02:00 | 2027-04-21T08:00:00+02:00/2027-04-21T13:00:00+02:00 | 2027-04-24T08:00:00+02:00/2027-04-24T13:00:00+02:00 | 2027-04-28T08:00:00+02:00/2027-04-28T13:00:00+02:00 | 2027-05-01T08:00:00+02:00/2027-05-01T13:00:00+02:00 | 2027-05-05T08:00:00+02:00/2027-05-05T13:00:00+02:00 | 2027-05-08T08:00:00+02:00/2027-05-08T13:00:00+02:00 | 2027-05-12T08:00:00+02:00/2027-05-12T13:00:00+02:00 | 2027-05-15T08:00:00+02:00/2027-05-15T13:00:00+02:00 | 2027-05-19T08:00:00+02:00/2027-05-19T13:00:00+02:00 | 2027-05-22T08:00:00+02:00/2027-05-22T13:00:00+02:00 | 2027-05-26T08:00:00+02:00/2027-05-26T13:00:00+02:00 | 2027-05-29T08:00:00+02:00/2027-05-29T13:00:00+02:00 | 2027-06-02T08:00:00+02:00/2027-06-02T13:00:00+02:00 | 2027-06-05T08:00:00+02:00/2027-06-05T13:00:00+02:00 | 2027-06-09T08:00:00+02:00/2027-06-09T13:00:00+02:00 | 2027-06-12T08:00:00+02:00/2027-06-12T13:00:00+02:00 | 2027-06-16T08:00:00+02:00/2027-06-16T13:00:00+02:00 | 2027-06-19T08:00:00+02:00/2027-06-19T13:00:00+02:00 | 2027-06-23T08:00:00+02:00/2027-06-23T13:00:00+02:00 | 2027-06-26T08:00:00+02:00/2027-06-26T13:00:00+02:00 | 2027-06-30T08:00:00+02:00/2027-06-30T13:00:00+02:00 | 2027-07-03T08:00:00+02:00/2027-07-03T13:00:00+02:00 | 2027-07-07T08:00:00+02:00/2027-07-07T13:00:00+02:00 | 2027-07-10T08:00:00+02:00/2027-07-10T13:00:00+02:00 | 2027-07-14T08:00:00+02:00/2027-07-14T13:00:00+02:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "",
     "adresse": "Place Clemenceau",
@@ -175,13 +138,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "0c852d62b0c5b895",
+    "empreinte": "db6d939dfbace7a5",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-de-montoire-sur-le-loir-montoire-sur-le-loir-fr-2530795/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -218,7 +181,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-de-naveil-naveil-fr-2838750/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -255,7 +218,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-hebdomadaire-de-moree-moree-fr-5184801/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -292,7 +255,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-hebdomadaire-de-pezou-pezou-fr-4973107/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -300,9 +263,9 @@
     "titre": "Marché hebdomadaire de la Ville-aux-Clercs",
     "description": "Rendez-vous tous les mardis après-midi au petit marché de la Ville-aux-Clercs ! Marché à la Ville-aux-Clercs. Venez rencontrer nos commerçants. Vous y trouverez : Earl « Le petit Perche » - fromages de chèvre, Pizza Sympa, un boucher de Châteaudun et Les saveurs du marché 45: commerce ambulant fruits et légumes , crémerie, produits de la mer.",
     "date_debut": "2026-01-02",
-    "date_fin": "2026-12-31",
-    "horaires": "Du 2 janvier 2026 au 31 décembre 2026 Lundi Fermé Mardi 16:00 - 18:30 Mercredi Fermé Jeudi Fermé Vendredi Fermé Samedi Fermé Dimanche Fermé",
-    "creneaux": "2026-12-22T16:00:00+01:00/2026-12-22T18:30:00+01:00 | 2026-12-29T16:00:00+01:00/2026-12-29T18:30:00+01:00",
+    "date_fin": "2027-12-31",
+    "horaires": "Du 2 janvier 2026 au 31 décembre 2026 Du 2 janvier 2027 au 31 décembre 2027 Lundi Fermé Mardi 16:00 - 18:30 Mercredi Fermé Jeudi Fermé Vendredi Fermé Samedi Fermé Dimanche Fermé Lundi Fermé Mardi 16:00 - 19:30 Mercredi Fermé Jeudi Fermé Vendredi Fermé Samedi Fermé Dimanche Fermé",
+    "creneaux": "2026-12-22T16:00:00+01:00/2026-12-22T18:30:00+01:00 | 2026-12-29T16:00:00+01:00/2026-12-29T18:30:00+01:00 | 2027-01-05T16:00:00+01:00/2027-01-05T19:30:00+01:00 | 2027-01-12T16:00:00+01:00/2027-01-12T19:30:00+01:00 | 2027-01-19T16:00:00+01:00/2027-01-19T19:30:00+01:00 | 2027-01-26T16:00:00+01:00/2027-01-26T19:30:00+01:00 | 2027-02-02T16:00:00+01:00/2027-02-02T19:30:00+01:00 | 2027-02-09T16:00:00+01:00/2027-02-09T19:30:00+01:00 | 2027-02-16T16:00:00+01:00/2027-02-16T19:30:00+01:00 | 2027-02-23T16:00:00+01:00/2027-02-23T19:30:00+01:00 | 2027-03-02T16:00:00+01:00/2027-03-02T19:30:00+01:00 | 2027-03-09T16:00:00+01:00/2027-03-09T19:30:00+01:00 | 2027-03-16T16:00:00+01:00/2027-03-16T19:30:00+01:00 | 2027-03-23T16:00:00+01:00/2027-03-23T19:30:00+01:00 | 2027-03-30T16:00:00+02:00/2027-03-30T19:30:00+02:00 | 2027-04-06T16:00:00+02:00/2027-04-06T19:30:00+02:00 | 2027-04-13T16:00:00+02:00/2027-04-13T19:30:00+02:00 | 2027-04-20T16:00:00+02:00/2027-04-20T19:30:00+02:00 | 2027-04-27T16:00:00+02:00/2027-04-27T19:30:00+02:00 | 2027-05-04T16:00:00+02:00/2027-05-04T19:30:00+02:00 | 2027-05-11T16:00:00+02:00/2027-05-11T19:30:00+02:00 | 2027-05-18T16:00:00+02:00/2027-05-18T19:30:00+02:00 | 2027-05-25T16:00:00+02:00/2027-05-25T19:30:00+02:00 | 2027-06-01T16:00:00+02:00/2027-06-01T19:30:00+02:00 | 2027-06-08T16:00:00+02:00/2027-06-08T19:30:00+02:00 | 2027-06-15T16:00:00+02:00/2027-06-15T19:30:00+02:00 | 2027-06-22T16:00:00+02:00/2027-06-22T19:30:00+02:00 | 2027-06-29T16:00:00+02:00/2027-06-29T19:30:00+02:00 | 2027-07-06T16:00:00+02:00/2027-07-06T19:30:00+02:00 | 2027-07-13T16:00:00+02:00/2027-07-13T19:30:00+02:00 | 2027-07-20T16:00:00+02:00/2027-07-20T19:30:00+02:00 | 2027-07-27T16:00:00+02:00/2027-07-27T19:30:00+02:00 | 2027-08-03T16:00:00+02:00/2027-08-03T19:30:00+02:00 | 2027-08-10T16:00:00+02:00/2027-08-10T19:30:00+02:00 | 2027-08-17T16:00:00+02:00/2027-08-17T19:30:00+02:00 | 2027-08-24T16:00:00+02:00/2027-08-24T19:30:00+02:00 | 2027-08-31T16:00:00+02:00/2027-08-31T19:30:00+02:00 | 2027-09-07T16:00:00+02:00/2027-09-07T19:30:00+02:00 | 2027-09-14T16:00:00+02:00/2027-09-14T19:30:00+02:00 | 2027-09-21T16:00:00+02:00/2027-09-21T19:30:00+02:00 | 2027-09-28T16:00:00+02:00/2027-09-28T19:30:00+02:00 | 2027-10-05T16:00:00+02:00/2027-10-05T19:30:00+02:00 | 2027-10-12T16:00:00+02:00/2027-10-12T19:30:00+02:00 | 2027-10-19T16:00:00+02:00/2027-10-19T19:30:00+02:00 | 2027-10-26T16:00:00+02:00/2027-10-26T19:30:00+02:00 | 2027-11-02T16:00:00+01:00/2027-11-02T19:30:00+01:00 | 2027-11-09T16:00:00+01:00/2027-11-09T19:30:00+01:00 | 2027-11-16T16:00:00+01:00/2027-11-16T19:30:00+01:00 | 2027-11-23T16:00:00+01:00/2027-11-23T19:30:00+01:00 | 2027-11-30T16:00:00+01:00/2027-11-30T19:30:00+01:00 | 2027-12-07T16:00:00+01:00/2027-12-07T19:30:00+01:00 | 2027-12-14T16:00:00+01:00/2027-12-14T19:30:00+01:00 | 2027-12-21T16:00:00+01:00/2027-12-21T19:30:00+01:00 | 2027-12-28T16:00:00+01:00/2027-12-28T19:30:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "",
     "adresse": "Place du puits",
@@ -323,13 +286,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "b7812547052cec7c",
+    "empreinte": "26d9544def979435",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-hebdomadaire-de-la-ville-aux-clercs-la-ville-aux-clercs-fr-3498015/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -366,7 +329,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-percheron-de-mondoubleau-mondoubleau-fr-2530796/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -403,7 +366,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-a-aze-aze-fr-2962670/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -440,7 +403,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-a-mondoubleau-mondoubleau-fr-2959441/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -477,7 +440,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-a-savigny-sur-braye-savigny-sur-braye-fr-2960060/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -514,7 +477,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/mille-et-une-couleurs-de-paques-a-la-commanderie-darville-couetron-au-perche-fr-3592723/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -551,7 +514,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-aux-plantes-et-produits-du-terroir-sasnieres-fr-2530931/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -588,7 +551,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/rendez-vous-aux-jardins-du-plessis-sasnieres-sasnieres-fr-3680683/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -625,7 +588,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/fete-de-la-musique-a-la-commanderie-darville-couetron-au-perche-fr-6575443/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -662,7 +625,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/les-medievales-darville-couetron-au-perche-fr-154464/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -708,8 +671,8 @@
     "description": "Un cours de cuisine = un thème différent ! Cour de cuisine à Loir-en-Vallée. Après un cours avec le Chef Mikaël vous serez un cordon bleu à la maison. Vous repartez du cours avec un plat pour 4 personnes. Réservations obligatoires. Thèmes des cours à lire ci-dessous.",
     "date_debut": "2026-10-01",
     "date_fin": "2026-12-17",
-    "horaires": "Du 1 octobre 2026 au 15 octobre 2026 Du 5 novembre 2026 au 10 décembre 2026 Du 16 décembre 2026 au 17 décembre 2026 Jeudi 17:30 - 20:00 Jeudi 17:30 - 20:00 Mercredi 17:30 - 20:00 Jeudi 17:30 - 20:00",
-    "creneaux": "2026-12-16T17:30:00+01:00/2026-12-16T20:00:00+01:00 | 2026-12-17T17:30:00+01:00/2026-12-17T20:00:00+01:00",
+    "horaires": "Du 1 octobre 2026 au 15 octobre 2026 Du 5 novembre 2026 au 10 décembre 2026 Du 16 décembre 2026 au 17 décembre 2026 Jeudi 17:30 - 20:00 Jeudi 17:30 - 20:00 Jeudi 17:30 - 20:00",
+    "creneaux": "2026-12-17T17:30:00+01:00/2026-12-17T20:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Restaurant au jardin des Saveurs,",
     "adresse": "3 Rue du Val de Braye",
@@ -730,13 +693,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "2c299d302c72610c",
+    "empreinte": "54084ec21b7407a3",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/cours-de-cuisine-a-loir-en-vallee-loir-en-vallee-fr-3587191/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -773,7 +736,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/la-borne-a-boursay-boursay-fr-6890692/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -810,7 +773,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/visites-guidees-de-la-commanderie-templiere-darville-couetron-au-perche-fr-2807453/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -847,81 +810,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/concours-photo-a-selommes-selommes-fr-6863537/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
-    "id": "ot-vendome-5655992",
-    "titre": "Exposition Pixel Percheron à Vendôme",
-    "description": "Nouvelle exposition à découvrir dans votre médiathèque. Exposition Pixel Percheron à Vendôme. Exposition photographique de l’association Pixel Percheron. Tout public.",
-    "date_debut": "2026-11-12",
-    "date_fin": "2026-12-16",
-    "horaires": "Du 12 novembre 2026 au 16 décembre 2026 Lundi Fermé Mardi 10:00 - 12:00 14:00 - 18:00 Mercredi 10:00 - 19:00 Jeudi 14:00 - 18:00 Vendredi 10:00 - 12:00 14:00 - 18:00 Samedi 10:00 - 12:00 14:00 - 18:00 Dimanche Fermé",
-    "creneaux": "2026-12-16T10:00:00+01:00/2026-12-16T19:00:00+01:00",
-    "horaires_fin_estimee": "non",
-    "lieu_nom": "Médiathèque, Médiathèque,",
-    "adresse": "Rue Poterie",
-    "code_postal": "41100",
-    "commune": "Vendôme",
-    "latitude": "47.7927704",
-    "longitude": "1.06549040",
-    "categorie": "Exposition",
-    "tarifs": "Gratuit",
-    "gratuit": "oui",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/484974410-1207226531409075-9059318331464712859-n-2.jpg",
-    "telephone": "02 54 89 43 66",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "49694559",
-    "lieu_correspondance": "nom",
-    "lieu_candidats": "",
-    "empreinte": "de3a409dea80663d",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/exposition-pixel-percheron-a-vendome-vendome-fr-5655992/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
-    "id": "ot-vendome-6731015",
-    "titre": "Heure du conte à Vendôme",
-    "description": "Heure du conte à la médiathèque de Vendôme. Heure du conte à Vendôme. Les jeunes lecteurs sont invités à un voyage au cœur des histoires et de l’imaginaire. Albums, récits merveilleux et aventures fantastiques seront au programme de ce moment de lecture et de découverte. À partir de 4 ans.",
-    "date_debut": "2026-11-25",
-    "date_fin": "2026-12-16",
-    "horaires": "Du 25 novembre 2026 au 16 décembre 2026 Mercredi à 15:00",
-    "creneaux": "2026-12-16T15:00:00+01:00/2026-12-16T17:00:00+01:00",
-    "horaires_fin_estimee": "oui",
-    "lieu_nom": "Médiathèque, Parc Ronsard",
-    "adresse": "",
-    "code_postal": "41100",
-    "commune": "Vendôme",
-    "latitude": "47.7925557",
-    "longitude": "1.0654747",
-    "categorie": "Littérature",
-    "tarifs": "Gratuit",
-    "gratuit": "oui",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/fb-135.jpg",
-    "telephone": "02 54 89 43 66",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "16365137",
-    "lieu_correspondance": "nom_proche",
-    "lieu_candidats": "",
-    "empreinte": "29dacb14df160aec",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/heure-du-conte-a-vendome-vendome-fr-6731015/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -967,8 +856,8 @@
     "description": "Abbaye on Ice revient à Vendôme pour sa 12e édition du 27 novembre 2026 au 17 janvier 2027, transformant le parvis Rochambeau en un espace festif et convivial. Abbaye on Ice à Vendôme. Petits et grands s’y retrouvent pour découvrir ou redécouvrir les plaisirs de la glisse dans une ambiance chaleureuse. Porté par les bénévoles et les services municipaux, l’événement offre un décor féérique et des tarifs inchangés pour rester accessible à tous. Plus qu’une patinoire, c’est un rendez-vous hivernal devenu rituel, créateur de partage et de souvenirs. Programme complet ci-dessous.",
     "date_debut": "2026-11-28",
     "date_fin": "2027-01-17",
-    "horaires": "Du 28 novembre 2026 au 3 décembre 2026 Du 5 décembre 2026 au 13 décembre 2026 Du 14 décembre 2026 au 20 décembre 2026 Du 21 décembre 2026 au 31 décembre 2026 Du 1 janvier 2027 au 3 janvier 2027 Du 4 janvier 2027 au 15 janvier 2027 Du 16 janvier 2027 au 17 janvier 2027 Lundi 16:00 - 19:00 Mardi 16:00 - 19:00 Mercredi 10:00 - 19:00 Jeudi 16:00 - 19:00 Samedi 10:00 - 19:00 Dimanche 10:00 - 19:00 * Billetterie en ligne : https://vendome.francepatinoire.fr/ Jeudi 16:00 - 19:00 Vendredi 16:00 - 19:00 Samedi 13:30 - 19:00 Dimanche 13:30 - 19:00 * Billetterie en ligne : …",
-    "creneaux": "2026-12-16T10:00:00+01:00/2026-12-16T19:00:00+01:00 | 2026-12-17T16:00:00+01:00/2026-12-17T19:00:00+01:00 | 2026-12-18T16:00:00+01:00/2026-12-18T19:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T19:00:00+01:00 | 2026-12-20T10:00:00+01:00/2026-12-20T19:00:00+01:00 | 2026-12-21T10:00:00+01:00/2026-12-21T19:00:00+01:00 | 2026-12-22T10:00:00+01:00/2026-12-22T19:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T19:00:00+01:00 | 2026-12-24T10:00:00+01:00/2026-12-24T18:00:00+01:00 | 2026-12-25T14:00:00+01:00/2026-12-25T19:00:00+01:00 | 2026-12-26T10:00:00+01:00/2026-12-26T19:00:00+01:00 | 2026-12-27T10:00:00+01:00/2026-12-27T19:00:00+01:00 | 2026-12-28T10:00:00+01:00/2026-12-28T19:00:00+01:00 | 2026-12-29T10:00:00+01:00/2026-12-29T19:00:00+01:00 | 2026-12-30T10:00:00+01:00/2026-12-30T19:00:00+01:00 | 2026-12-31T10:00:00+01:00/2026-12-31T18:00:00+01:00 | 2027-01-01T14:00:00+01:00/2027-01-01T19:00:00+01:00 | 2027-01-02T10:00:00+01:00/2027-01-02T19:00:00+01:00 | 2027-01-03T13:30:00+01:00/2027-01-03T19:00:00+01:00 | 2027-01-04T16:00:00+01:00/2027-01-04T19:00:00+01:00 | 2027-01-05T16:00:00+01:00/2027-01-05T19:00:00+01:00 | 2027-01-06T10:00:00+01:00/2027-01-06T19:00:00+01:00 | 2027-01-07T16:00:00+01:00/2027-01-07T19:00:00+01:00 | 2027-01-08T16:00:00+01:00/2027-01-08T19:00:00+01:00 | 2027-01-09T13:30:00+01:00/2027-01-09T19:00:00+01:00 | 2027-01-10T13:30:00+01:00/2027-01-10T19:00:00+01:00 | 2027-01-11T16:00:00+01:00/2027-01-11T19:00:00+01:00 | 2027-01-12T16:00:00+01:00/2027-01-12T19:00:00+01:00 | 2027-01-13T10:00:00+01:00/2027-01-13T19:00:00+01:00 | 2027-01-14T16:00:00+01:00/2027-01-14T19:00:00+01:00 | 2027-01-15T16:00:00+01:00/2027-01-15T19:00:00+01:00 | 2027-01-16T10:00:00+01:00/2027-01-16T16:00:00+01:00 | 2027-01-17T10:00:00+01:00/2027-01-17T18:00:00+01:00",
+    "horaires": "Du 28 novembre 2026 au 3 décembre 2026 Du 5 décembre 2026 au 13 décembre 2026 Du 14 décembre 2026 au 20 décembre 2026 Du 21 décembre 2026 au 31 décembre 2026 Du 1 janvier 2027 au 3 janvier 2027 Du 4 janvier 2027 au 15 janvier 2027 Du 16 janvier 2027 au 17 janvier 2027 Lundi 16:00 - 19:00 Mardi 16:00 - 19:00 Mercredi 10:00 - 19:00 Jeudi 16:00 - 19:00 Samedi 10:00 - 19:00 Dimanche 10:00 - 19:00 * Billetterie en ligne : https://vendome.francepatinoire.fr/ Lundi 16:00 - 19:00 Mardi 16:00 - 19:00 Mercredi 10:00 - 19:00 Jeudi 16:00 - 19:00 Vendredi 16:00 - 19:00 Samedi 13:30 - 19:00 Dimanche 13:30 …",
+    "creneaux": "2026-12-17T16:00:00+01:00/2026-12-17T19:00:00+01:00 | 2026-12-18T16:00:00+01:00/2026-12-18T19:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T19:00:00+01:00 | 2026-12-20T10:00:00+01:00/2026-12-20T19:00:00+01:00 | 2026-12-21T10:00:00+01:00/2026-12-21T19:00:00+01:00 | 2026-12-22T10:00:00+01:00/2026-12-22T19:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T19:00:00+01:00 | 2026-12-24T10:00:00+01:00/2026-12-24T18:00:00+01:00 | 2026-12-25T14:00:00+01:00/2026-12-25T19:00:00+01:00 | 2026-12-26T10:00:00+01:00/2026-12-26T19:00:00+01:00 | 2026-12-27T10:00:00+01:00/2026-12-27T19:00:00+01:00 | 2026-12-28T10:00:00+01:00/2026-12-28T19:00:00+01:00 | 2026-12-29T10:00:00+01:00/2026-12-29T19:00:00+01:00 | 2026-12-30T10:00:00+01:00/2026-12-30T19:00:00+01:00 | 2026-12-31T10:00:00+01:00/2026-12-31T18:00:00+01:00 | 2027-01-01T14:00:00+01:00/2027-01-01T19:00:00+01:00 | 2027-01-02T10:00:00+01:00/2027-01-02T19:00:00+01:00 | 2027-01-03T13:30:00+01:00/2027-01-03T19:00:00+01:00 | 2027-01-04T16:00:00+01:00/2027-01-04T19:00:00+01:00 | 2027-01-05T16:00:00+01:00/2027-01-05T19:00:00+01:00 | 2027-01-06T10:00:00+01:00/2027-01-06T19:00:00+01:00 | 2027-01-07T16:00:00+01:00/2027-01-07T19:00:00+01:00 | 2027-01-08T16:00:00+01:00/2027-01-08T19:00:00+01:00 | 2027-01-09T13:30:00+01:00/2027-01-09T19:00:00+01:00 | 2027-01-10T13:30:00+01:00/2027-01-10T19:00:00+01:00 | 2027-01-11T16:00:00+01:00/2027-01-11T19:00:00+01:00 | 2027-01-12T16:00:00+01:00/2027-01-12T19:00:00+01:00 | 2027-01-13T10:00:00+01:00/2027-01-13T19:00:00+01:00 | 2027-01-14T16:00:00+01:00/2027-01-14T19:00:00+01:00 | 2027-01-15T16:00:00+01:00/2027-01-15T19:00:00+01:00 | 2027-01-16T10:00:00+01:00/2027-01-16T16:00:00+01:00 | 2027-01-17T10:00:00+01:00/2027-01-17T18:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Parvis Rochambeau, Parvis Rochambeau",
     "adresse": "",
@@ -989,13 +878,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "047545995a623cf6",
+    "empreinte": "ac5d21face4d25e2",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/abbaye-on-ice-a-vendome-vendome-fr-2639251/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1032,7 +921,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/visite-commentee-de-prieure-et-chapelle-saint-pierre-la-motte-a-vendome-vendome-fr-6712867/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1041,8 +930,8 @@
     "description": "Exposition de peintures & créations à Vendôme L’artiste vendômoise Vanessa Varnier expose une quarantaine d’œuvres, principalement consacrées aux chats et aux félins, mais aussi à d’autres espèces animales, durant tout le mois de Décembre, sous le passage de l'imprimerie à Vendôme.",
     "date_debut": "2026-12-01",
     "date_fin": "2026-12-31",
-    "horaires": "Du 1 décembre 2026 au 12 décembre 2026 Du 13 décembre 2026 au 20 décembre 2026 Du 14 décembre 2026 au 19 décembre 2026 Du 21 décembre 2026 au 31 décembre 2026 Lundi Fermé Jeudi 10:00 - 12:00 14:00 - 18:00 Vendredi 10:00 - 12:00 14:00 - 18:00 Samedi 10:00 - 12:00 14:00 - 18:00 Dimanche Fermé Dimanche 14:00 - 18:00 Lundi Fermé Mardi 10:00 - 12:00 14:00 - 18:00 Mercredi 10:00 - 12:00 14:00 - 18:00 Jeudi 10:00 - 12:00 14:00 - 18:00 Vendredi 10:00 - 12:00 14:00 - 18:00 Samedi 10:00 - 12:00 14:00 - 18:00 Dimanche Fermé Lundi Fermé Mardi 10:00 - 12:00 14:00 - 18:00 Mercredi 10:00 - 12:00 14:00 - …",
-    "creneaux": "2026-12-16T10:00:00+01:00/2026-12-16T12:00:00+01:00 | 2026-12-16T14:00:00+01:00/2026-12-16T18:00:00+01:00 | 2026-12-17T10:00:00+01:00/2026-12-17T12:00:00+01:00 | 2026-12-17T14:00:00+01:00/2026-12-17T18:00:00+01:00 | 2026-12-18T10:00:00+01:00/2026-12-18T12:00:00+01:00 | 2026-12-18T14:00:00+01:00/2026-12-18T18:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T12:00:00+01:00 | 2026-12-19T14:00:00+01:00/2026-12-19T18:00:00+01:00 | 2026-12-20T14:00:00+01:00/2026-12-20T18:00:00+01:00 | 2026-12-22T10:00:00+01:00/2026-12-22T12:00:00+01:00 | 2026-12-22T14:00:00+01:00/2026-12-22T18:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T12:00:00+01:00 | 2026-12-23T14:00:00+01:00/2026-12-23T18:00:00+01:00 | 2026-12-24T10:00:00+01:00/2026-12-24T12:00:00+01:00 | 2026-12-24T14:00:00+01:00/2026-12-24T18:00:00+01:00 | 2026-12-25T10:00:00+01:00/2026-12-25T12:00:00+01:00 | 2026-12-25T14:00:00+01:00/2026-12-25T18:00:00+01:00 | 2026-12-26T10:00:00+01:00/2026-12-26T12:00:00+01:00 | 2026-12-26T14:00:00+01:00/2026-12-26T18:00:00+01:00 | 2026-12-29T10:00:00+01:00/2026-12-29T12:00:00+01:00 | 2026-12-29T14:00:00+01:00/2026-12-29T18:00:00+01:00 | 2026-12-30T10:00:00+01:00/2026-12-30T12:00:00+01:00 | 2026-12-30T14:00:00+01:00/2026-12-30T18:00:00+01:00 | 2026-12-31T10:00:00+01:00/2026-12-31T12:00:00+01:00 | 2026-12-31T14:00:00+01:00/2026-12-31T18:00:00+01:00",
+    "horaires": "Du 1 décembre 2026 au 12 décembre 2026 Du 13 décembre 2026 au 20 décembre 2026 Du 14 décembre 2026 au 19 décembre 2026 Du 21 décembre 2026 au 31 décembre 2026 Lundi Fermé Mardi 10:00 - 12:00 14:00 - 18:00 Mercredi 10:00 - 12:00 14:00 - 18:00 Jeudi 10:00 - 12:00 14:00 - 18:00 Vendredi 10:00 - 12:00 14:00 - 18:00 Samedi 10:00 - 12:00 14:00 - 18:00 Dimanche Fermé Dimanche 14:00 - 18:00 Lundi Fermé Jeudi 10:00 - 12:00 14:00 - 18:00 Vendredi 10:00 - 12:00 14:00 - 18:00 Samedi 10:00 - 12:00 14:00 - 18:00 Dimanche Fermé Lundi Fermé Mardi 10:00 - 12:00 14:00 - 18:00 Mercredi 10:00 - 12:00 14:00 - …",
+    "creneaux": "2026-12-17T10:00:00+01:00/2026-12-17T12:00:00+01:00 | 2026-12-17T14:00:00+01:00/2026-12-17T18:00:00+01:00 | 2026-12-18T10:00:00+01:00/2026-12-18T12:00:00+01:00 | 2026-12-18T14:00:00+01:00/2026-12-18T18:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T12:00:00+01:00 | 2026-12-19T14:00:00+01:00/2026-12-19T18:00:00+01:00 | 2026-12-20T14:00:00+01:00/2026-12-20T18:00:00+01:00 | 2026-12-22T10:00:00+01:00/2026-12-22T12:00:00+01:00 | 2026-12-22T14:00:00+01:00/2026-12-22T18:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T12:00:00+01:00 | 2026-12-23T14:00:00+01:00/2026-12-23T18:00:00+01:00 | 2026-12-24T10:00:00+01:00/2026-12-24T12:00:00+01:00 | 2026-12-24T14:00:00+01:00/2026-12-24T18:00:00+01:00 | 2026-12-25T10:00:00+01:00/2026-12-25T12:00:00+01:00 | 2026-12-25T14:00:00+01:00/2026-12-25T18:00:00+01:00 | 2026-12-26T10:00:00+01:00/2026-12-26T12:00:00+01:00 | 2026-12-26T14:00:00+01:00/2026-12-26T18:00:00+01:00 | 2026-12-29T10:00:00+01:00/2026-12-29T12:00:00+01:00 | 2026-12-29T14:00:00+01:00/2026-12-29T18:00:00+01:00 | 2026-12-30T10:00:00+01:00/2026-12-30T12:00:00+01:00 | 2026-12-30T14:00:00+01:00/2026-12-30T18:00:00+01:00 | 2026-12-31T10:00:00+01:00/2026-12-31T12:00:00+01:00 | 2026-12-31T14:00:00+01:00/2026-12-31T18:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Boutique brocante du Passage,",
     "adresse": "10 Place Saint-Martin",
@@ -1063,13 +952,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "046b6e12e6ca2fa2",
+    "empreinte": "93d770dc5fe66dc2",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/exposition-vanessa-varnier-a-vendome-vendome-fr-6924275/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1079,7 +968,7 @@
     "date_debut": "2026-12-01",
     "date_fin": "2026-12-23",
     "horaires": "Du 1 décembre 2026 au 23 décembre 2026 Mardi 16:00 - 18:00 Mercredi 10:00 - 12:00 15:00 - 18:00 Vendredi 15:00 - 19:00 Samedi 10:00 - 13:00",
-    "creneaux": "2026-12-16T10:00:00+01:00/2026-12-16T12:00:00+01:00 | 2026-12-16T15:00:00+01:00/2026-12-16T18:00:00+01:00 | 2026-12-18T15:00:00+01:00/2026-12-18T19:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T13:00:00+01:00 | 2026-12-22T16:00:00+01:00/2026-12-22T18:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T12:00:00+01:00 | 2026-12-23T15:00:00+01:00/2026-12-23T18:00:00+01:00",
+    "creneaux": "2026-12-18T15:00:00+01:00/2026-12-18T19:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T13:00:00+01:00 | 2026-12-22T16:00:00+01:00/2026-12-22T18:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T12:00:00+01:00 | 2026-12-23T15:00:00+01:00/2026-12-23T18:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Médiathèque, 17 bis",
     "adresse": "rue Bout de Haies",
@@ -1100,13 +989,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "3f1a9ce25a7cb8d6",
+    "empreinte": "4f25a931b4dd68e2",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/exposition-a-la-decouverte-de-la-science-fiction-a-selommes-selommes-fr-6269996/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1116,7 +1005,7 @@
     "date_debut": "2026-12-01",
     "date_fin": "2026-12-23",
     "horaires": "Du 1 décembre 2026 au 23 décembre 2026 Mardi 15:00 - 19:00 Mercredi 10:00 - 13:00 14:00 - 18:00 Jeudi 16:00 - 18:00 Vendredi 15:00 - 18:00 Samedi 10:00 - 13:00",
-    "creneaux": "2026-12-16T10:00:00+01:00/2026-12-16T13:00:00+01:00 | 2026-12-16T14:00:00+01:00/2026-12-16T18:00:00+01:00 | 2026-12-17T16:00:00+01:00/2026-12-17T18:00:00+01:00 | 2026-12-18T15:00:00+01:00/2026-12-18T18:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T13:00:00+01:00 | 2026-12-22T15:00:00+01:00/2026-12-22T19:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T13:00:00+01:00 | 2026-12-23T14:00:00+01:00/2026-12-23T18:00:00+01:00",
+    "creneaux": "2026-12-17T16:00:00+01:00/2026-12-17T18:00:00+01:00 | 2026-12-18T15:00:00+01:00/2026-12-18T18:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T13:00:00+01:00 | 2026-12-22T15:00:00+01:00/2026-12-22T19:00:00+01:00 | 2026-12-23T10:00:00+01:00/2026-12-23T13:00:00+01:00 | 2026-12-23T14:00:00+01:00/2026-12-23T18:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Médiathèque Nef Europa, Quartier Marescot",
     "adresse": "",
@@ -1137,13 +1026,13 @@
     "lieu_uid": "52669778",
     "lieu_correspondance": "nom",
     "lieu_candidats": "",
-    "empreinte": "d5014f981b284e1b",
+    "empreinte": "480e5d5ffd99a05b",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/jeu-de-piste-de-noel-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6000468/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1153,7 +1042,7 @@
     "date_debut": "2026-12-05",
     "date_fin": "2026-12-23",
     "horaires": "Du 5 décembre 2026 au 23 décembre 2026 Lundi Fermé Mardi 16:30 - 17:30 Mercredi 15:00 - 17:00 Jeudi Fermé Vendredi Fermé Samedi 15:00 - 17:00 Dimanche Fermé",
-    "creneaux": "2026-12-16T15:00:00+01:00/2026-12-16T17:00:00+01:00 | 2026-12-19T15:00:00+01:00/2026-12-19T17:00:00+01:00 | 2026-12-22T16:30:00+01:00/2026-12-22T17:30:00+01:00 | 2026-12-23T15:00:00+01:00/2026-12-23T17:00:00+01:00",
+    "creneaux": "2026-12-19T15:00:00+01:00/2026-12-19T17:00:00+01:00 | 2026-12-22T16:30:00+01:00/2026-12-22T17:30:00+01:00 | 2026-12-23T15:00:00+01:00/2026-12-23T17:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Bibilothèque municipale,",
     "adresse": "12 Rue de la Mairie",
@@ -1174,13 +1063,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "8d280ad0438a0837",
+    "empreinte": "c346346a62c2cf94",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/exposition-face-aux-ecrans-a-souge-souge-fr-5898892/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1221,87 +1110,13 @@
     "doublons_possibles": ""
   },
   {
-    "id": "ot-vendome-6109627",
-    "titre": "Atelier créatif à Selommes",
-    "description": "Nouvel atelier dans votre médiathèque... Atelier créatif à Selommes. Écrivez l'histoire de Gruluche, la grue du futur, et créez votre écorce. À partir de 9 ans. 10 places maximum. Sur réservation.",
-    "date_debut": "2026-12-16",
-    "date_fin": "2026-12-16",
-    "horaires": "Le 16 décembre 2026 14:00",
-    "creneaux": "2026-12-16T14:00:00+01:00/2026-12-16T16:00:00+01:00",
-    "horaires_fin_estimee": "oui",
-    "lieu_nom": "Médiathèque, 17 bis",
-    "adresse": "rue Bout de Haies",
-    "code_postal": "41100",
-    "commune": "Selommes",
-    "latitude": "47.7537567",
-    "longitude": "1.19278067",
-    "categorie": "",
-    "tarifs": "Gratuit",
-    "gratuit": "oui",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Grue-2.jpg",
-    "telephone": "02 54 23 83 34",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "",
-    "lieu_correspondance": "aucun",
-    "lieu_candidats": "",
-    "empreinte": "b75d4269346a9a8b",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-creatif-a-selommes-selommes-fr-6109627/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
-    "id": "ot-vendome-6850137",
-    "titre": "Concert de Noël de l'école de musique à Vendôme",
-    "description": "Moment musical au Minotaure. Concert de Noël de l'école de musique à Vendôme. Venez partager un moment musical unique avec les élèves, fiers de vous présenter le fruit de leur travail de l’année sur le thème le Voyage dans le temps.",
-    "date_debut": "2026-12-16",
-    "date_fin": "2026-12-16",
-    "horaires": "Le 16 décembre 2026 18:30",
-    "creneaux": "2026-12-16T18:30:00+01:00/2026-12-16T20:30:00+01:00",
-    "horaires_fin_estimee": "oui",
-    "lieu_nom": "Le Minotaure,",
-    "adresse": "Rue César de Vendôme",
-    "code_postal": "41100",
-    "commune": "Vendôme",
-    "latitude": "47.79169",
-    "longitude": "1.07139",
-    "categorie": "Concert",
-    "tarifs": "Gratuit",
-    "gratuit": "oui",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Minotaure.jpg",
-    "telephone": "02 54 89 44 70",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "28598992",
-    "lieu_correspondance": "nom",
-    "lieu_candidats": "",
-    "empreinte": "6101dbcb5b44dd49",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/concert-de-noel-de-lecole-de-musique-a-vendome-vendome-fr-6850137/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
     "id": "ot-vendome-6221087",
     "titre": "Exposition : Patrice Rat à Selommes",
     "description": "Nouvelle exposition à découvrir dans votre médiathèque. Exposition : Patrice Rat à Selommes. Patrice Rat est un artiste peintre et aquarelliste français, attaché au terroir du Vendômois et de la vallée du Loir. Tout public. Vernissage et dédicaces le samedi 19 décembre à 11h30.",
     "date_debut": "2026-12-16",
     "date_fin": "2026-12-21",
-    "horaires": "Du 16 décembre 2026 au 21 décembre 2026 Mercredi 10:00 - 12:00 15:00 - 18:00 Vendredi 15:00 - 19:00 Samedi 10:00 - 13:00",
-    "creneaux": "2026-12-16T10:00:00+01:00/2026-12-16T12:00:00+01:00 | 2026-12-16T15:00:00+01:00/2026-12-16T18:00:00+01:00 | 2026-12-18T15:00:00+01:00/2026-12-18T19:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T13:00:00+01:00",
+    "horaires": "Du 16 décembre 2026 au 21 décembre 2026 Vendredi 15:00 - 19:00 Samedi 10:00 - 13:00",
+    "creneaux": "2026-12-18T15:00:00+01:00/2026-12-18T19:00:00+01:00 | 2026-12-19T10:00:00+01:00/2026-12-19T13:00:00+01:00",
     "horaires_fin_estimee": "non",
     "lieu_nom": "Médiathèque, 17 bis",
     "adresse": "rue Bout de Haies",
@@ -1322,87 +1137,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "efbf17b17d0d9887",
+    "empreinte": "cd134e5e5e4a9470",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/exposition-patrice-rat-a-selommes-selommes-fr-6221087/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
-    "id": "ot-vendome-6927732",
-    "titre": "Spectacle de Noël à Montoire-sur-le Loir",
-    "description": "« En route pour Noël » par la compagnie « À conter d'aujourd'hui ». Spectacle de Noël à Montoire-sur-le Loir. Spectacle de conte, chansons et musique avec Nicolas Bourdon et Véronique Petel. \"Un chariot à histoire, comme un orgue de barbarie mais avec ces boîtes à musique de Noël… Pourquoi n’y avait-t ’il pas de melons au Noël du château ? Pourquoi le père noël ne roule plus à moto ? Par la compagnie « A conter d’aujourd’hui »\". À partir de 5 ans. Sur réservation.",
-    "date_debut": "2026-12-16",
-    "date_fin": "2026-12-16",
-    "horaires": "Le 16 décembre 2026 15:30",
-    "creneaux": "2026-12-16T15:30:00+01:00/2026-12-16T17:30:00+01:00",
-    "horaires_fin_estimee": "oui",
-    "lieu_nom": "Médiathèque Nef Europa, Quartier Marescot",
-    "adresse": "",
-    "code_postal": "41800",
-    "commune": "Montoire-sur-le-Loir",
-    "latitude": "47.7519035",
-    "longitude": "0.86116542",
-    "categorie": "Noël",
-    "tarifs": "",
-    "gratuit": "",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Noel-E.-PLEUVRY---Vendome-Tourisme--2-.jpg",
-    "telephone": "02 54 72 72 60",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "52669778",
-    "lieu_correspondance": "nom",
-    "lieu_candidats": "",
-    "empreinte": "757e15661b4200bd",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/spectacle-de-noel-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6927732/",
-    "date_collecte": "2026-12-16",
-    "doublons_possibles": ""
-  },
-  {
-    "id": "ot-vendome-5400946",
-    "titre": "Spectacle « Les secrets du Père Noël » à Savigny-sur-Braye",
-    "description": "Théâtre, marionnette & musique avec Isabelle Turco. Spectacle « Les secrets du Père Noël » à Savigny-sur-Braye. \"L’histoire est celle de Noëlle, qui retombe sur une petite valise mystérieuse, plein de de jouets de son enfance et qui lui rappellera un souvenir bien particulier : sa rencontre dingue avec le père-noël ! Eh oui, car petite, Noëllie a eu la chance incroyable de rencontrer le Père-Noël et de passer du temps avec lui. Elle connaît donc quelques-uns de ses secrets, qu’elle est prête à partager avec son public.\" Par La Tite Compagnie. Pour les enfants de 3 à 7 ans. 40 places. Réservation recommandée.",
-    "date_debut": "2026-12-16",
-    "date_fin": "2026-12-16",
-    "horaires": "Le 16 décembre 2026 11:00 à 11:35",
-    "creneaux": "2026-12-16T11:00:00+01:00/2026-12-16T11:35:00+01:00",
-    "horaires_fin_estimee": "non",
-    "lieu_nom": "Médiathèque-ludothèque Agora Braye,",
-    "adresse": "7 rue Hélène Boucher",
-    "code_postal": "41360",
-    "commune": "Savigny-sur-Braye",
-    "latitude": "47.8803782",
-    "longitude": "0.80756125",
-    "categorie": "Noël",
-    "tarifs": "Gratuit",
-    "gratuit": "oui",
-    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Agora--1-.jpg",
-    "telephone": "02 54 85 59 01",
-    "email": "",
-    "site_web": "",
-    "organisateur": "",
-    "agenda_cible_uid": "3531706",
-    "agenda_cible_slug": "vendome-tourisme",
-    "lieu_uid": "6415443",
-    "lieu_correspondance": "nom",
-    "lieu_candidats": "",
-    "empreinte": "a17fcf7ba13af08b",
-    "source_id": "ot-vendome",
-    "source_nom": "Office de Tourisme du Vendômois",
-    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
-    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
-    "url_fiche": "https://www.vendome-tourisme.fr/offres/spectacle-les-secrets-du-pere-noel-a-savigny-sur-braye-savigny-sur-braye-fr-5400946/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1439,7 +1180,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/les-bodins-friends-a-vendome-vendome-fr-6433808/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": "catv-les-bodins-and-friends | vendome-les-bodins-and-friends"
   },
   {
@@ -1550,7 +1291,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/spectacle-pour-les-tout-petits-a-selommes-selommes-fr-4018100/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1587,7 +1328,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-de-noel-a-danze-danze-fr-3402075/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1624,7 +1365,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-cuisine-special-fetes-a-aze-aze-fr-6912880/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1633,8 +1374,8 @@
     "description": "Moment musical au Minotaure. Audition de la classe des cuivres à Vendôme. Venez partager un moment musical unique avec les élèves dans le cadre enchateur d'Abbaye On Ice.",
     "date_debut": "2026-12-19",
     "date_fin": "2026-12-19",
-    "horaires": "Le 19 décembre 2026 10:00",
-    "creneaux": "2026-12-19T10:00:00+01:00/2026-12-19T12:00:00+01:00",
+    "horaires": "Le 19 décembre 2026 11:00",
+    "creneaux": "2026-12-19T11:00:00+01:00/2026-12-19T13:00:00+01:00",
     "horaires_fin_estimee": "oui",
     "lieu_nom": "La patinoire, Quartier Rochambeau",
     "adresse": "",
@@ -1655,14 +1396,51 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "49acf72837a107c5",
+    "empreinte": "fdfbebd95ff2ffb3",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/audition-de-la-classe-des-cuivres-a-vendome-vendome-fr-6850140/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-2652394",
+    "titre": "La Fête @ Noël à Vendôme",
+    "description": "Rendez-vous pour la dernière boum de l'année, avec concerts, animations, bingo musical, karaoké et cadeaux à gagner. La Fête @ Noël à Vendôme. Avec Marave + Rouache + DJ MDLN + animations. Ouverture des portes 19h, bar et petite restauration sur place. Vous pourrez déposer à l'entrée un jouet au profit de l'association France Terre d'Asile.",
+    "date_debut": "2026-12-19",
+    "date_fin": "2026-12-19",
+    "horaires": "Le 19 décembre 2026 19:00",
+    "creneaux": "2026-12-19T19:00:00+01:00/2026-12-19T21:00:00+01:00",
+    "horaires_fin_estimee": "oui",
+    "lieu_nom": "Le Minotaure - 3ème Volume,",
+    "adresse": "Rue César de Vendôme",
+    "code_postal": "41100",
+    "commune": "Vendôme",
+    "latitude": "47.7921424",
+    "longitude": "1.07142372",
+    "categorie": "Concert",
+    "tarifs": "7,00 €",
+    "gratuit": "non",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Le-Minotaure--E.-Pleuvry---Vendome-Tourisme--1-.jpg",
+    "telephone": "",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "28598992",
+    "lieu_correspondance": "nom_proche",
+    "lieu_candidats": "",
+    "empreinte": "19dcc6181703df6a",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/la-fete-noel-a-vendome-vendome-fr-2652394/",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": "catv-la-fete-a-noel-2026 | vendome-la-fete-a-noel-2026"
   },
   {
     "id": "catv-la-fete-a-noel-2026",
@@ -1699,7 +1477,7 @@
     "lieu_uid": "",
     "lieu_correspondance": "",
     "lieu_candidats": "",
-    "doublons_possibles": "vendome-la-fete-a-noel-2026"
+    "doublons_possibles": "ot-vendome-2652394 | vendome-la-fete-a-noel-2026"
   },
   {
     "id": "vendome-la-fete-a-noel-2026",
@@ -1736,7 +1514,7 @@
     "lieu_uid": "",
     "lieu_correspondance": "",
     "lieu_candidats": "",
-    "doublons_possibles": "catv-la-fete-a-noel-2026"
+    "doublons_possibles": "ot-vendome-2652394 | catv-la-fete-a-noel-2026"
   },
   {
     "id": "ot-vendome-6932903",
@@ -1772,7 +1550,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/la-magie-des-fetes-sinvite-dans-les-rues-a-vendome-vendome-fr-6932903/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1809,13 +1587,13 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-de-noel-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-2639267/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
     "id": "ot-vendome-6932905",
     "titre": "Marché des Artisans d’Art du Vendômois à Vendôme",
-    "description": "Un joli rendez-vous placé sous le signe de la découverte et de l’artisanat local. Marché des Artisans d’Art du Vendômois à Vendôme. Venez à la rencontre des artisans d’art du Vendômois et découvrez un univers de créativité, de passion et de savoir-faire. Ce marché sera l’occasion de flâner parmi de belles créations, de découvrir des métiers et des talents, et de mettre à l’honneur le travail artisanal dans toute sa diversité.",
+    "description": "Venez à la rencontre de 19 exposants et découvrez toute la diversité de leurs créations et de leurs savoir-faire. Marché des Artisans d’Art du Vendômois à Vendôme. Venez à la rencontre des artisans d’art du Vendômois et découvrez un univers de créativité, de passion et de savoir-faire. Ce marché sera l’occasion de flâner parmi de belles créations, de découvrir des métiers et des talents, et de mettre à l’honneur le travail artisanal dans toute sa diversité : bijoux, céramique, maroquinerie, décoration, cosmétiques naturels, gourmandises…",
     "date_debut": "2026-12-19",
     "date_fin": "2026-12-20",
     "horaires": "Du 19 décembre 2026 au 20 décembre 2026 Samedi 10:00 - 19:00 Dimanche 10:00 - 19:00",
@@ -1840,13 +1618,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "887b078138005186",
+    "empreinte": "03582af519eff5e2",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-des-artisans-dart-du-vendomois-a-vendome-vendome-fr-6932905/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": "vendome-marche-des-artisans-dart-du-vendomois"
   },
   {
@@ -1920,7 +1698,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/musique-a-courtanvaux-festival-de-noel-a-besse-sur-braye-besse-sur-braye-fr-6922560/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1957,7 +1735,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/noel-a-la-commanderie-darville-couetron-au-perche-fr-3939618/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -1994,7 +1772,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/visite-guidee-a-la-lueur-de-la-bougie-a-besse-sur-braye-besse-sur-braye-fr-5249505/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2031,7 +1809,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/concert-de-saint-martin-des-bois-saint-martin-des-bois-fr-6852158/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2068,7 +1846,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/concert-a-vendome-vendome-fr-6961952/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2105,7 +1883,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/rando-tombola-a-prunay-cassereau-prunay-cassereau-fr-6961950/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2179,7 +1957,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/dj-set-de-noel-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6882952/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2216,7 +1994,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-famille-ecusson-en-laine-feutree-couetron-au-perche-fr-6882956/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2290,7 +2068,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/fetes-de-fin-dannee-a-repere-sauvage-la-ville-aux-clercs-fr-6922559/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2327,7 +2105,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/menus-de-fetes-a-loir-en-vallee-loir-en-vallee-fr-6935624/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2364,7 +2142,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/menu-de-noel-a-oucques-la-nouvelle-oucques-la-nouvelle-fr-6949545/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2401,7 +2179,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/visite-aux-flambeaux-a-la-commanderie-templiere-darville-couetron-au-perche-fr-2928920/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2438,7 +2216,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-famille-couronne-des-rois-couetron-au-perche-fr-6882955/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2475,7 +2253,81 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/chantier-benevole-plantation-a-aze-danze-aze-fr-6076235/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-5268428",
+    "titre": "« Les p’tits chœurs » à Montoire-sur-le Loir",
+    "description": "Un bon moment à partager dans votre médiathèque. « Les p’tits chœurs » à Montoire-sur-le Loir. Un moment enchanteur autour des comptines à partager avec les petits de 0 à 6 ans. Une parenthèse musicale pleine de douceur et de complicité. Réservation à l’accueil ou par téléphone.",
+    "date_debut": "2027-01-06",
+    "date_fin": "2027-01-06",
+    "horaires": "Le 6 janvier 2027 10:00 10:45",
+    "creneaux": "2027-01-06T10:00:00+01:00/2027-01-06T12:00:00+01:00 | 2027-01-06T10:45:00+01:00/2027-01-06T12:45:00+01:00",
+    "horaires_fin_estimee": "oui",
+    "lieu_nom": "Médiathèque Nef Europa, Quartier Marescot",
+    "adresse": "",
+    "code_postal": "41800",
+    "commune": "Montoire-sur-le-Loir",
+    "latitude": "47.7519035",
+    "longitude": "0.86116542",
+    "categorie": "Littérature",
+    "tarifs": "Gratuit",
+    "gratuit": "oui",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/montoire-mediatheque-004.jpg",
+    "telephone": "02 54 72 72 60",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "52669778",
+    "lieu_correspondance": "nom",
+    "lieu_candidats": "",
+    "empreinte": "af0b4bad3fae2741",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/les-ptits-choeurs-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-5268428/",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-6163870",
+    "titre": "Exposition « Des crayons et des couleurs » à Montoire-sur-le Loir",
+    "description": "Nouvelle exposition à découvrir dans votre médiathèque. Exposition « Des crayons et des couleurs » à Montoire-sur-le Loir. Exposition de Philippe Chenet. Vernissage le 9 janvier à 11h ; atelier coloriage adultes le 30 janvier.",
+    "date_debut": "2027-01-08",
+    "date_fin": "2027-01-30",
+    "horaires": "Du 8 janvier 2027 au 30 janvier 2027 Lundi Fermé Mardi 15:00 - 19:00 Mercredi 10:00 - 13:00 14:00 - 18:00 Jeudi 16:00 - 18:00 Vendredi 15:00 - 18:00 Samedi 10:00 - 13:00 Dimanche Fermé",
+    "creneaux": "2027-01-08T15:00:00+01:00/2027-01-08T18:00:00+01:00 | 2027-01-09T10:00:00+01:00/2027-01-09T13:00:00+01:00 | 2027-01-12T15:00:00+01:00/2027-01-12T19:00:00+01:00 | 2027-01-13T10:00:00+01:00/2027-01-13T13:00:00+01:00 | 2027-01-13T14:00:00+01:00/2027-01-13T18:00:00+01:00 | 2027-01-14T16:00:00+01:00/2027-01-14T18:00:00+01:00 | 2027-01-15T15:00:00+01:00/2027-01-15T18:00:00+01:00 | 2027-01-16T10:00:00+01:00/2027-01-16T13:00:00+01:00 | 2027-01-19T15:00:00+01:00/2027-01-19T19:00:00+01:00 | 2027-01-20T10:00:00+01:00/2027-01-20T13:00:00+01:00 | 2027-01-20T14:00:00+01:00/2027-01-20T18:00:00+01:00 | 2027-01-21T16:00:00+01:00/2027-01-21T18:00:00+01:00 | 2027-01-22T15:00:00+01:00/2027-01-22T18:00:00+01:00 | 2027-01-23T10:00:00+01:00/2027-01-23T13:00:00+01:00 | 2027-01-26T15:00:00+01:00/2027-01-26T19:00:00+01:00 | 2027-01-27T10:00:00+01:00/2027-01-27T13:00:00+01:00 | 2027-01-27T14:00:00+01:00/2027-01-27T18:00:00+01:00 | 2027-01-28T16:00:00+01:00/2027-01-28T18:00:00+01:00 | 2027-01-29T15:00:00+01:00/2027-01-29T18:00:00+01:00 | 2027-01-30T10:00:00+01:00/2027-01-30T13:00:00+01:00",
+    "horaires_fin_estimee": "non",
+    "lieu_nom": "Médiathèque Nef Europa, Quartier Marescot",
+    "adresse": "",
+    "code_postal": "41800",
+    "commune": "Montoire-sur-le-Loir",
+    "latitude": "47.7518818",
+    "longitude": "0.86118151",
+    "categorie": "Exposition",
+    "tarifs": "Gratuit",
+    "gratuit": "oui",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/montoire-mediatheque-004.jpg",
+    "telephone": "02 54 72 72 60",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "52669778",
+    "lieu_correspondance": "nom",
+    "lieu_candidats": "",
+    "empreinte": "30ac2370ca5de0db",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/exposition-des-crayons-et-des-couleurs-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6163870/",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2512,7 +2364,44 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/chantier-benevole-plantation-a-choue-choue-fr-6936539/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-2822623",
+    "titre": "Marché de la Vallée-de-Ronsard à Couture-sur-Loir",
+    "description": "Mettez vos sens en éveil grâce à ce marché ! Marché de la Vallée-de-Ronsard à Couture-sur-Loir. Chaque 2ème et 4ème dimanche de chaque mois, venez rencontrer des producteurs et commerçants locaux : bières, pains, fruits, légumes, miel, olives, pâtes, fleurs, pâtisseries, viande, artisanat. Les exposants présents peuvent changer à chaque marché.",
+    "date_debut": "2027-01-10",
+    "date_fin": "2027-12-12",
+    "horaires": "Le 10 janvier 2027 09:00 Le 24 janvier 2027 09:00 Le 14 février 2027 09:00 Le 28 février 2027 09:00 Le 14 mars 2027 09:00 Le 28 mars 2027 09:00 Le 11 avril 2027 09:00 Le 25 avril 2027 09:00 Le 9 mai 2027 09:00 Le 23 mai 2027 09:00 Le 13 juin 2027 09:00 Le 27 juin 2027 09:00 Le 11 juillet 2027 09:00 Le 25 juillet 2027 09:00 Le 8 août 2027 09:00 Le 22 août 2027 09:00 Le 12 septembre 2027 09:00 Le 26 septembre 2027 09:00 Le 10 octobre 2027 09:00 Le 24 octobre 2027 09:00 Le 14 novembre 2027 09:00 Le 28 novembre 2027 09:00 Le 12 décembre 2027 09:00",
+    "creneaux": "2027-01-10T09:00:00+01:00/2027-01-10T11:00:00+01:00 | 2027-01-24T09:00:00+01:00/2027-01-24T11:00:00+01:00 | 2027-02-14T09:00:00+01:00/2027-02-14T11:00:00+01:00 | 2027-02-28T09:00:00+01:00/2027-02-28T11:00:00+01:00 | 2027-03-14T09:00:00+01:00/2027-03-14T11:00:00+01:00 | 2027-03-28T09:00:00+02:00/2027-03-28T11:00:00+02:00 | 2027-04-11T09:00:00+02:00/2027-04-11T11:00:00+02:00 | 2027-04-25T09:00:00+02:00/2027-04-25T11:00:00+02:00 | 2027-05-09T09:00:00+02:00/2027-05-09T11:00:00+02:00 | 2027-05-23T09:00:00+02:00/2027-05-23T11:00:00+02:00 | 2027-06-13T09:00:00+02:00/2027-06-13T11:00:00+02:00 | 2027-06-27T09:00:00+02:00/2027-06-27T11:00:00+02:00 | 2027-07-11T09:00:00+02:00/2027-07-11T11:00:00+02:00 | 2027-07-25T09:00:00+02:00/2027-07-25T11:00:00+02:00 | 2027-08-08T09:00:00+02:00/2027-08-08T11:00:00+02:00 | 2027-08-22T09:00:00+02:00/2027-08-22T11:00:00+02:00 | 2027-09-12T09:00:00+02:00/2027-09-12T11:00:00+02:00 | 2027-09-26T09:00:00+02:00/2027-09-26T11:00:00+02:00 | 2027-10-10T09:00:00+02:00/2027-10-10T11:00:00+02:00 | 2027-10-24T09:00:00+02:00/2027-10-24T11:00:00+02:00 | 2027-11-14T09:00:00+01:00/2027-11-14T11:00:00+01:00 | 2027-11-28T09:00:00+01:00/2027-11-28T11:00:00+01:00 | 2027-12-12T09:00:00+01:00/2027-12-12T11:00:00+01:00",
+    "horaires_fin_estimee": "oui",
+    "lieu_nom": "Centre bourg, Centre bourg, Couture-sur-Loir",
+    "adresse": "",
+    "code_postal": "41800",
+    "commune": "Vallée-de-Ronsard",
+    "latitude": "47.7541215",
+    "longitude": "0.6873523",
+    "categorie": "Marché",
+    "tarifs": "Gratuit",
+    "gratuit": "oui",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Marche-Montoire-sur-le-Loir---Laurence-Mary-Vendome-Tourisme---31-.jpg",
+    "telephone": "02 54 72 42 03",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "",
+    "lieu_correspondance": "aucun",
+    "lieu_candidats": "",
+    "empreinte": "c24b336096fbd06f",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-de-la-vallee-de-ronsard-a-couture-sur-loir-vallee-de-ronsard-fr-2822623/",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2549,7 +2438,81 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-poterie-ceramique-a-boursay-boursay-fr-6936538/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-3343687",
+    "titre": "Ciné-média à Montoire-sur-le Loir",
+    "description": "Pause cinéma à la médiathèque de Montoire-sur-le Loir ! Ciné-média à Montoire-sur-le Loir. Un moment convivial pour les curieux d’image et de récit, amateurs ou passionnés, à vivre ensemble dans l’univers du 7ᵉ art. Une séance pour échanger, découvrir et partager autour du cinéma et des médias. Contacter la médiathèque pour connaître le film diffusé.",
+    "date_debut": "2027-01-12",
+    "date_fin": "2027-01-12",
+    "horaires": "Le 12 janvier 2027 18:00",
+    "creneaux": "2027-01-12T18:00:00+01:00/2027-01-12T20:00:00+01:00",
+    "horaires_fin_estimee": "oui",
+    "lieu_nom": "Médiathèque Nef Europa, Quartier Marescot",
+    "adresse": "",
+    "code_postal": "41800",
+    "commune": "Montoire-sur-le-Loir",
+    "latitude": "47.7518890",
+    "longitude": "0.86113860",
+    "categorie": "Cinéma",
+    "tarifs": "Gratuit",
+    "gratuit": "oui",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/cinema-strip-2713352-1280.jpg",
+    "telephone": "02 54 72 72 60",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "52669778",
+    "lieu_correspondance": "nom",
+    "lieu_candidats": "",
+    "empreinte": "190416d6b4bfa866",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/cine-media-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-3343687/",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-6734499",
+    "titre": "Heure du conte à Montoire-sur-le Loir",
+    "description": "Heure du conte à la médiathèque Nef Europa ! Heure du conte à Montoire-sur-le Loir. Lecture d'histoires pour les jeunes enfants autour d'un thème. « Des histoires… Pour bien démarrer l’année ! » À partir de 4 ans.",
+    "date_debut": "2027-01-13",
+    "date_fin": "2027-01-13",
+    "horaires": "Le 13 janvier 2027 16:00",
+    "creneaux": "2027-01-13T16:00:00+01:00/2027-01-13T18:00:00+01:00",
+    "horaires_fin_estimee": "oui",
+    "lieu_nom": "Médiathèque,",
+    "adresse": "3 Place Clemenceau",
+    "code_postal": "41800",
+    "commune": "Montoire-sur-le-Loir",
+    "latitude": "47.7518783",
+    "longitude": "0.86120299",
+    "categorie": "Littérature",
+    "tarifs": "Gratuit",
+    "gratuit": "oui",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/FB-144.jpg",
+    "telephone": "02 54 72 72 60",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "",
+    "lieu_correspondance": "aucun",
+    "lieu_candidats": "",
+    "empreinte": "802f201961c216bd",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/heure-du-conte-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6734499/",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2623,7 +2586,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/chantier-benevole-plantation-a-la-fontenelle-la-fontenelle-fr-6936533/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2734,7 +2697,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-leonor-chante-barbara-a-vendome-vendome-fr-6882901/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2771,7 +2734,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/salon-des-sciences-en-vendomois-vendome-fr-6189046/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2808,7 +2771,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/chantier-benevole-plantation-au-plessis-dorin-le-plessis-dorin-fr-6936532/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2845,7 +2808,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/festival-de-musiques-actuelles-a-vendome-vendome-fr-6166923/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2882,7 +2845,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-laine-feutree-bouteille-isotherme-a-boursay-boursay-fr-6166927/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2919,7 +2882,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/la-compagnie-creole-a-vendome-vendome-fr-6433806/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2956,7 +2919,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/marche-de-selommes-selommes-fr-2917674/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -2993,7 +2956,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/8eme-edition-avec-ou-sans-fils-vents-contraires-a-vendome-vendome-fr-6882931/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3030,7 +2993,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/8eme-edition-avec-ou-sans-fils-kamp-a-vendome-vendome-fr-6882908/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3067,7 +3030,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/cine-ptit-dej-sens-dessus-dessous-a-vendome-vendome-fr-6195642/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3104,7 +3067,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/moments-musicaux-avec-lecole-de-musique-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6961954/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3141,7 +3104,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/moments-musicaux-de-lecole-de-musique-a-vendome-vendome-fr-6122756/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3178,7 +3141,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-vannerie-de-paille-bouquet-de-moisson-a-boursay-boursay-fr-6684737/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3215,7 +3178,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/8eme-edition-avec-ou-sans-fils-affects-a-vendome-vendome-fr-6882928/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3252,7 +3215,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-laine-feutree-sac-a-main-niveau-2-a-boursay-boursay-fr-6166924/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3289,7 +3252,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/8eme-edition-avec-ou-sans-fils-chantier-parades-a-vendome-vendome-fr-6882907/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3326,7 +3289,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/8eme-edition-avec-ou-sans-fils-guillaume-et-harold-a-vendome-vendome-fr-6882909/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3363,7 +3326,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/chantier-benevole-plantation-a-oucques-la-nouvelle-oucques-la-nouvelle-fr-6936534/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3400,7 +3363,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/8eme-edition-avec-ou-sans-fils-subjectif-lune-a-vendome-vendome-fr-6882906/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3437,7 +3400,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/concert-de-lharmonie-municipale-de-vendome-a-naveil-naveil-fr-6961955/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3474,7 +3437,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/formation-plessage-a-boursay-boursay-fr-2661494/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3511,7 +3474,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/visite-guidee-les-potentiels-du-plessage-a-boursay-boursay-fr-5376310/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3548,7 +3511,44 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-boule-lumineuse-en-laine-feutree-a-boursay-boursay-fr-6166925/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
+    "doublons_possibles": ""
+  },
+  {
+    "id": "ot-vendome-6756873",
+    "titre": "Atelier à la carte \"portés acrobatiques de l'Amour !\" et création cirque/musique à Couëtron-au-Perche",
+    "description": "Le Cheptel Aleïkoum a le plaisir de vous partager les prochaines actus du Perch'Oir, son école de cirque ! Atelier à la carte \"portés acrobatiques de l'Amour !\" et création cirque/musique à Couëtron-au-Perche. Au programme : dimanche 14 février : rendez-vous autour des portés acrobatiques de l'Amour encadré par Carine Nunes à la Grange de St Agil. Ouverts aux débutants et aux initiés, pour tous les types de duo (amoureux, parents, enfants, ami(e)...) à partir de 8 ans. Apportez votre repas. Réservations obligatoires. RV à l'école (derrière la mairie). Puis du 22 au 26 février (1ère semaine des vacances) : atelier de création cirque et musique à partir de 7 ans encadré par Carine Nunes et Nedjma Benchaïb Le Coeur.",
+    "date_debut": "2027-02-14",
+    "date_fin": "2027-02-26",
+    "horaires": "Dimanche 14 février 2027 Du 22 février 2027 au 26 février 2027 10:00 - 12:00 13:30 - 15:30 Ouvert",
+    "creneaux": "2027-02-14T10:00:00+01:00/2027-02-14T12:00:00+01:00 | 2027-02-14T13:30:00+01:00/2027-02-14T15:30:00+01:00",
+    "horaires_fin_estimee": "non",
+    "lieu_nom": "",
+    "adresse": "5 Rue des Chevaliers, SAINT-AGIL",
+    "code_postal": "41170",
+    "commune": "Couëtron-au-Perche",
+    "latitude": "48.0360918",
+    "longitude": "0.9275661",
+    "categorie": "Stages et ateliers",
+    "tarifs": "10 €",
+    "gratuit": "non",
+    "image_url": "https://cdt41.media.tourinsoft.eu/upload/Chapiteau-2.jpg",
+    "telephone": "Composer le numéro\n\t\t\t\t\t\t\t\t\t02 54 89 74 36",
+    "email": "",
+    "site_web": "",
+    "organisateur": "",
+    "agenda_cible_uid": "3531706",
+    "agenda_cible_slug": "vendome-tourisme",
+    "lieu_uid": "",
+    "lieu_correspondance": "aucun",
+    "lieu_candidats": "",
+    "empreinte": "611f0ce06403c667",
+    "source_id": "ot-vendome",
+    "source_nom": "Office de Tourisme du Vendômois",
+    "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
+    "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
+    "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-a-la-carte-portes-acrobatiques-de-lamour-et-creation-cirque-musique-a-couetron-au-perche-couetron-au-perche-fr-6756873/",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3585,7 +3585,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/moments-musicaux-a-vendome-vendome-fr-6961957/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3696,7 +3696,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/jerome-commandeur-a-vendome-vendome-fr-6433804/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3733,7 +3733,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/celine-dion-tribute-a-besse-sur-braye-besse-sur-braye-fr-6953398/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3770,7 +3770,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/projection-documentaire-nul-homme-nest-une-ile-de-d-marchais-a-saint-agil-couetron-au-perche-fr-6166930/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3807,7 +3807,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/bal-renaissance-formation-musicale-et-musiques-anciennes-a-lunay-lunay-fr-6961956/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3844,7 +3844,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/formation-taille-et-creation-de-trognes-a-boursay-boursay-fr-5291837/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3881,7 +3881,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/celine-dion-tribute-a-chateau-renault-chateau-renault-fr-6916653/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3918,7 +3918,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/atelier-vivant-a-la-maison-botanique-boursay-fr-2549540/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3955,7 +3955,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-soleil-planete-a-montoire-sur-le-loir-montoire-sur-le-loir-fr-6890693/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -3992,7 +3992,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-soleil-planete-a-vendome-vendome-fr-6890694/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4103,7 +4103,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/solo-arturo-brachetti-a-vendome-vendome-fr-6935626/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": "catv-arturo-brachetti | vendome-arturo-brachetti"
   },
   {
@@ -4140,7 +4140,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/decouvrir-ou-se-perfectionner-en-apiculture-a-boursay-boursay-fr-5560359/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4177,7 +4177,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-et-noubliez-pas-la-piece-a-vendome-vendome-fr-6882903/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4288,7 +4288,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/american-gospel-by-gospel-pour-100-voix-a-vendome-vendome-fr-6890706/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": "catv-american-gospel-by-gospel-pour-100-voix | vendome-american-gospel-by-gospel-pour-100-voix-2"
   },
   {
@@ -4325,7 +4325,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/greffe-et-taille-darbres-fruitiers-a-boursay-boursay-fr-2662697/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4362,7 +4362,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-laine-feutree-tableau-ou-affiche-feutree-a-boursay-boursay-fr-6936536/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4399,7 +4399,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/julien-dassin-chante-joe-dassin-a-vendome-vendome-fr-6433801/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4436,7 +4436,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/festigraphie-vendome-fr-6961951/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4473,7 +4473,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-veronica-swift-a-vendome-vendome-fr-6882916/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4510,7 +4510,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/cine-magie-les-petites-betes-a-vendome-vendome-fr-6882925/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4547,13 +4547,13 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-salades-sauvages-comestibles-a-boursay-boursay-fr-6936537/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
     "id": "ot-vendome-6961953",
     "titre": "Moments musicaux à Savigny-sur-Braye",
-    "description": "Deux rendez-vous pour célébrer la musique et le plaisir de jouer ! Moments musicaux à Savigny-sur-Braye. Venez découvrir les talents des musiciens adultes lors de leur audition (24 mars) et profitez d’un spectacle proposé par les élèves de l’école élémentaire de Savigny, avec la participation de l’Orchestre à l’École le 30 mars.",
+    "description": "Deux rendez-vous pour célébrer la musique et le plaisir de jouer ! Moments musicaux à Savigny-sur-Braye. Venez découvrir les talents des musiciens adultes lors de leur audition (24 mars à l'auditorium) et profitez d’un spectacle proposé par les élèves de l’école élémentaire de Savigny, avec la participation de l’Orchestre à l’École le 30 mars à la salle Sirius.",
     "date_debut": "2027-03-24",
     "date_fin": "2027-03-30",
     "horaires": "Du 24 mars 2027 au 30 mars 2027 Mardi à 18:00 Mercredi à 18:30",
@@ -4578,13 +4578,13 @@
     "lieu_uid": "",
     "lieu_correspondance": "aucun",
     "lieu_candidats": "",
-    "empreinte": "ac4ee205a68595da",
+    "empreinte": "b9b64cdeb5781118",
     "source_id": "ot-vendome",
     "source_nom": "Office de Tourisme du Vendômois",
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/moments-musicaux-a-savigny-sur-braye-savigny-sur-braye-fr-6961953/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4621,7 +4621,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/daniel-rabier-a-vendome-vendome-fr-5703497/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4658,7 +4658,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-hadrien-avec-un-h-a-vendome-vendome-fr-6890699/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4695,7 +4695,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/chantier-benevole-jardin-et-muret-en-silex-a-boursay-boursay-fr-6936529/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4732,7 +4732,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/ca-patine-a-tokyo-a-vendome-vendome-fr-6433803/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4769,7 +4769,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-tontine-grande-vannerie-de-jardin-a-boursay-boursay-fr-6076232/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4806,7 +4806,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-les-yeux-fermes-a-vendome-vendome-fr-6890698/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4843,7 +4843,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-plateaux-partages-a-vendome-vendome-fr-5257240/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4880,7 +4880,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/rendez-vous-avec-les-residents-eric-montchaud-a-vendome-vendome-fr-6195641/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4917,7 +4917,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/frederic-francois-a-vendome-vendome-fr-6433810/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4954,7 +4954,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/patouille-et-momo-les-contes-de-la-foret-a-vendome-vendome-fr-6882924/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -4991,7 +4991,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/les-vieilles-canailles-a-vendome-vendome-fr-6433799/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5102,7 +5102,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-faux-faire-faux-voir-a-vendome-vendome-fr-6890697/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5139,7 +5139,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-dominique-toute-seule-a-vendome-vendome-fr-6890696/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5176,7 +5176,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/projection-par-les-jeunes-du-ditep-de-saint-amand-longpre-a-vendome-vendome-fr-6882917/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5213,7 +5213,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/lhectare-faire-la-marguerite-a-lunay-lunay-fr-6890695/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5250,7 +5250,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-laine-feutree-petite-sculpture-en-feutre-plein-a-boursay-boursay-fr-6944301/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5287,7 +5287,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-observation-des-arbres-par-le-dessin-a-boursay-boursay-fr-6936531/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5324,7 +5324,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/stage-allumer-un-feu-comme-a-la-prehistoire-a-boursay-boursay-fr-6936530/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5361,7 +5361,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/temps-de-rencontre-ouvert-a-tous-tes-petite-fete-laineuse-a-boursay-boursay-fr-6936535/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5398,7 +5398,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/cine-gouter-comme-sur-des-roulettes-a-vendome-vendome-fr-6195662/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5435,7 +5435,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/courts-metrages-a-table-a-vendome-vendome-fr-6882932/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5472,7 +5472,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/rendez-vous-avec-les-residents-emmanuelle-tieu-a-vendome-vendome-fr-6882933/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5509,7 +5509,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/jean-baptiste-guegan-neuville-sur-brenne-fr-6938734/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   },
   {
@@ -5546,7 +5546,7 @@
     "source_site": "https://www.vendome-tourisme.fr/a-voir-a-faire/agenda/",
     "source_methode": "Collecte automatisée des fiches de l'agenda public du site (alimenté par Tourinsoft)",
     "url_fiche": "https://www.vendome-tourisme.fr/offres/festival-les-rockomotives-a-vendome-vendome-fr-2531082/",
-    "date_collecte": "2026-12-16",
+    "date_collecte": "2026-12-17",
     "doublons_possibles": ""
   }
 ]
